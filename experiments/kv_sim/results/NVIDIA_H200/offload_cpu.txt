@@ -1,0 +1,4 @@
+NVIDIA H200; Qwen3-VL-2B; [offload] KV pool 1066800 tokens, CPU tier 300 GB; per round 688 new + 50 question tokens, answer 1; 6 rounds, first 2 dropped
+M=  6000 offload  sessions  267 |     12.7 ms/question | from cache 0.85 | implied load >=  46.3 GB/s
+M= 16000 offload  sessions  101 |     48.3 ms/question | from cache 0.95 | implied load >=  36.3 GB/s
+M= 40000 offload  sessions   41 |    136.3 ms/question | from cache 0.98 | implied load >=  33.1 GB/s

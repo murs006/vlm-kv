@@ -1,0 +1,7 @@
+10% of cameras query every 2 s, the rest every 8 s; W = 32 s
+recompute, encoder outputs cached        |   299 cameras | hit 0% load 0% | copy 0 GB/s
+keep KV, LRU                             |   351 cameras | hit 65% load 0% | copy 0 GB/s
+keep KV, LRU + CPU memory                |   843 cameras | hit 29% load 71% | copy 23 GB/s
+keep KV, oracle + CPU memory             |   843 cameras | hit 56% load 44% | copy 14 GB/s
+keep KV, LRU, FP8 + 50%                  |  1125 cameras | hit 100% load 0% | copy 0 GB/s
+compute bound                            |   843 cameras | hit 100% load 0% | copy 0 GB/s

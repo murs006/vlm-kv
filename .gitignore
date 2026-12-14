@@ -1,0 +1,29 @@
+# Environment and runtime state
+.venv/
+.venv-*/
+__pycache__/
+common/.pids/
+
+# Raw run output (kept in $ROOT/raw_results/, see README): traces, logs, per-request logs
+*.nsys-rep
+*.sqlite
+*.log
+*.err
+*.pyspy.txt
+*.pt.trace.json.gz
+experiments/decode_anatomy/results/tooling_check/torch/
+experiments/exp3_capacity/results/*/validation/*.jsonl
+!experiments/exp3_capacity/results/*/validation/*.points.jsonl
+experiments/exp3_capacity/results/*/under_load/*.jsonl
+!experiments/exp3_capacity/results/*/under_load/*.points.jsonl
+!experiments/exp3_capacity/results/*/under_load/cells.jsonl
+!experiments/exp3_capacity/results/*/under_load/load_anatomy.jsonl
+experiments/kv_serve/results/embeds/
+# Per-answer records of the capacity runs (large; scored by kv_serve/answers.py)
+experiments/*/results/**/*_answers.jsonl
+
+# Test scratch output and discarded runs
+.pytest_cache/
+
+# Paper draft (not in this repo)
+paper/

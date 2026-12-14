@@ -1,0 +1,409 @@
+{"qid": 20, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 21, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 22, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 23, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I cut vegetables?", "q_b": "In the video, did I wrap sauce in flat bread?", "q_rev": "In the video, did I cut vegetables after wrapping sauce in flat bread?", "note": "q_rev repeated q's order"}
+{"qid": 24, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 37, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 38, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I cut tomatoes?", "q_b": "In the video, did I roll sauce in flatbreads?", "q_rev": "In the video, did I cut tomatoes after rolling sauce in flatbreads?", "note": "q_rev repeated q's order"}
+{"qid": 39, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 40, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 45, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 46, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I chop vegetables?", "q_b": "In the video, did I operate the heat regulator?", "q_rev": "In the video, did I chop vegetables after operating the heat regulator?", "note": "q_rev repeated q's order"}
+{"qid": 47, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 48, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 65, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 66, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 67, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 68, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 69, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I prepare the shawarma?", "q_b": "In the video, did I operate the mobile phone?", "q_rev": "In the video, did I prepare the shawarma after operating the mobile phone?", "note": "q_rev repeated q's order"}
+{"qid": 73, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 74, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 75, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I roll the sauce in flatbreads?", "q_b": "In the video, did I operate the mobile phone?", "q_rev": "In the video, did I roll the sauce in flatbreads after operating the mobile phone?", "note": "q_rev repeated q's order"}
+{"qid": 76, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 84, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 85, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 86, "parts_ok": false, "rev_ok": true, "issue": "none", "q_a": "In the video, did I turn off the stove?", "q_b": "In the video, did I remove the pan from the heat?", "q_rev": "In the video, did I remove the pan from heat before turning off the stove?", "note": "parts contained the order clause"}
+{"qid": 87, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 88, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I serve the shawarma?", "q_b": "In the video, did I add sauce?", "q_rev": "In the video, did I add sauce before serving the shawarma?", "note": "parts contained the order clause"}
+{"qid": 92, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 93, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did the person roll the sauce in the flat breads?", "q_b": "In the video, did the person operate the mobile phone?", "q_rev": "In the video, did the person roll the sauce in the flat breads after operating the mobile phone?", "note": "q_rev repeated q's order; 'the person' kept from q"}
+{"qid": 94, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 95, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 96, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I use the flat bread?", "q_b": "In the video, did I operate the mobile phone?", "q_rev": "In the video, did I operate the mobile phone before using the flat bread?", "note": "parts contained the order clause"}
+{"qid": 104, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 105, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 106, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 107, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 110, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 111, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 112, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 113, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I place the meat on the bread?", "q_b": "In the video, did I add condiments?", "q_rev": "In the video, did I place the meat on the bread after adding condiments?", "note": "q_rev repeated q's order"}
+{"qid": 130, "parts_ok": true, "rev_ok": false, "issue": "vague", "q_a": "In the video, did I wash the vegetables?", "q_b": "In the video, was the shawarma prepared?", "q_rev": "In the video, did I wash the vegetables after preparing the shawarma?", "note": "q_rev repeated q's order"}
+{"qid": 131, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 132, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 133, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 134, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I spread hummus on the bread?", "q_b": "In the video, did I shred the lettuce?", "q_rev": "In the video, did I spread hummus on the bread after shredding the lettuce?", "note": "q_rev repeated q's order"}
+{"qid": 140, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 141, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 142, "parts_ok": false, "rev_ok": true, "issue": "vague", "q_a": "In the video, did I prepare the pita?", "q_b": "In the video, did I start cooking?", "q_rev": "In the video, did any cooking start before I prepared the pita?", "note": "parts contained the order clause"}
+{"qid": 143, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, did I put the pan on the stove?", "q_b": "In the video, did I chop the herbs?", "q_rev": "In the video, did I chop the herbs before putting the pan on the stove?", "note": "ungrammatical; 'pan on the stove' is a state, recast as the placing action"}
+{"qid": 163, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 164, "parts_ok": true, "rev_ok": false, "issue": "none", "q_a": "In the video, did I enter the room?", "q_b": "In the video, was the kitchen light turned on?", "q_rev": "In the video, did I enter the room after the kitchen light was turned on?", "note": "q_rev repeated q's order"}
+{"qid": 165, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 166, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 180, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 181, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 186, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 187, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 188, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 189, "parts_ok": true, "rev_ok": true, "issue": "vague"}
+{"qid": 206, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 207, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 208, "parts_ok": false, "rev_ok": false, "issue": "none", "q_a": "In the video, did the whipping of eggs happen?", "q_b": "In the video, was the flour poured?", "q_rev": "In the video, was the flour poured after the eggs were whipped?", "note": "ungrammatical 'did the flour was poured'"}
+{"qid": 209, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 214, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 215, "parts_ok": false, "rev_ok": false, "issue": "none", "q_a": "In the video, did I pour the heavy whipping cream into a cup?", "q_b": "In the video, did I pour the flour?", "q_rev": "In the video, did I pour the flour after pouring the heavy whipping cream into a cup?", "note": "'into a cup' was added to the flour event"}
+{"qid": 216, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 217, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 218, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 234, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 235, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 237, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 238, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I roll the dough?", "q_b": "In the video, did I stir mixtures in bowls?", "q_rev": "In the video, did I stir mixtures in bowls before rolling the dough?", "note": "parts contained the order clause"}
+{"qid": 239, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I pour flour?", "q_b": "In the video, did I place the dough on the board?", "q_rev": "In the video, did I pour flour after placing the dough on the board?", "note": "q_rev repeated q's order"}
+{"qid": 250, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 251, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 254, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 255, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 256, "parts_ok": true, "rev_ok": true, "issue": "vague"}
+{"qid": 279, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 291, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 292, "parts_ok": true, "rev_ok": false, "issue": "state", "q_a": "In the video, did I pick a card?", "q_b": "In the video, is the deck spread out on the floor?", "q_rev": "In the video, did I pick a card after the deck was spread out on the floor?", "note": "q_rev repeated q's order"}
+{"qid": 293, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 294, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 298, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 299, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 309, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 310, "parts_ok": false, "rev_ok": true, "issue": "state", "q_a": "In the video, was lady X present in the room?", "q_b": "In the video, did I reshuffle the cards?", "q_rev": "In the video, did I reshuffle the cards before the lady X was present in the room?", "note": "q_a contained the order clause"}
+{"qid": 311, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 312, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I pick the cards?", "q_b": "In the video, did I play the cards?", "q_rev": "In the video, did I play the cards before I picked them?", "note": "parts contained the order clause"}
+{"qid": 317, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 318, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 330, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 332, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 343, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 344, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 345, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 348, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I play the poker card?", "q_b": "In the video, were the cards reshuffled?", "q_rev": "In the video, were the cards reshuffled before I played the poker card?", "note": "'they' had no referent"}
+{"qid": 349, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, were the poker cards reshuffled?", "q_b": "In the video, were the cards separated?", "q_rev": "In the video, was the card separation done after the poker card was reshuffled?", "note": "parts contained the order clause"}
+{"qid": 361, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 362, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 363, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 364, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 365, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 375, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 376, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 377, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 382, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 383, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 390, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I pick cards?", "q_b": "In the video, did I play poker?", "q_rev": "In the video, did I pick cards after playing poker?", "note": "q_rev repeated q's order"}
+{"qid": 391, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I pick cards?", "q_b": "In the video, did I reshuffle the cards?", "q_rev": "In the video, did I reshuffle before picking cards?", "note": "parts contained the order clause"}
+{"qid": 392, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I reshuffle?", "q_b": "In the video, did I play a poker card?", "q_rev": "In the video, did I reshuffle the cards after playing a poker card?", "note": "q_rev repeated q's order"}
+{"qid": 394, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I pick up a card?", "q_b": "In the video, did I reshuffle the deck?", "q_rev": "In the video, did I reshuffle the deck before picking up a card?", "note": "q_a contained the order clause"}
+{"qid": 395, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 404, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 405, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 406, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 407, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 408, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 409, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 419, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 420, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 421, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 422, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 423, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 424, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 425, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 426, "parts_ok": false, "rev_ok": true, "issue": "state", "q_a": "In the video, was I seated?", "q_b": "In the video, were the cards displayed face-up?", "q_rev": "In the video, were the cards displayed face-up before I was seated?", "note": "q_a contained the order clause"}
+{"qid": 440, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 441, "parts_ok": false, "rev_ok": true, "issue": "state", "q_a": "In the video, was the woman seen holding cards?", "q_b": "In the video, did I lay my cards on the floor?", "q_rev": "In the video, did I lay my cards on the floor before the woman was seen holding cards?", "note": "'mine' had no referent"}
+{"qid": 442, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 443, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 444, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 448, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 449, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did the lady pick up her cards?", "q_b": "In the video, were the cards laid out on the floor?", "q_rev": "In the video, were the cards laid out on the floor before the lady picked up her cards?", "note": "q_a contained the order clause"}
+{"qid": 450, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 451, "parts_ok": false, "rev_ok": true, "issue": "state", "q_a": "In the video, did the lady have cards in hand?", "q_b": "In the video, did the cards get shuffled?", "q_rev": "In the video, did the cards get shuffled before the lady had cards in hand?", "note": "q_a contained the order clause"}
+{"qid": 464, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 465, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 466, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 469, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 470, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 471, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, were the cards spread out on the rug?", "q_b": "In the video, did the game start?", "q_rev": "In the video, did the game start before the cards were spread out on the rug?", "note": "'did the cards spread out' misreads the passive"}
+{"qid": 472, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I pick a card from my hand?", "q_b": "In the video, did the woman look at her cards?", "q_rev": "In the video, did the woman look at her cards before I picked a card from my hand?", "note": "'hers' had no referent"}
+{"qid": 488, "parts_ok": false, "rev_ok": true, "issue": "state", "q_a": "In the video, was the rug visible?", "q_b": "In the video, did I start playing cards?", "q_rev": "In the video, did I start playing cards before the rug was visible?", "note": "q_a contained the order clause"}
+{"qid": 489, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 491, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 492, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was the heart card shown?", "q_b": "In the video, did a player pick more cards?", "q_rev": "In the video, did a player pick more cards before the heart card was shown?", "note": "garbled grammar in all three"}
+{"qid": 493, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did the woman put down a card?", "q_b": "In the video, were all cards laid out?", "q_rev": "In the video, did all cards get laid out before the woman put down a card?", "note": "parts contained the order clause"}
+{"qid": 513, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 514, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I sit at the table?", "q_b": "In the video, did I write with a pen?", "q_rev": "In the video, did I sit at the table after writing with a pen?", "note": "q_rev repeated q's order"}
+{"qid": 515, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 516, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 529, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 530, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 537, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 538, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 539, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was the person at the table?", "q_b": "In the video, did the person write in the notebook?", "q_rev": "In the video, did the person write in the notebook before being at the table?", "note": "garbled 'did the person at the table happen'"}
+{"qid": 540, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did the person sit at the table?", "q_b": "In the video, did the person use a pen?", "q_rev": "In the video, did the person sit at the table after using a pen?", "note": "q_rev repeated q's order"}
+{"qid": 541, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was the person in the apartment?", "q_b": "In the video, did the person use the pen?", "q_rev": "In the video, did the person use the pen before being in the apartment?", "note": "garbled; q_a contained the order clause"}
+{"qid": 550, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 551, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I turn the page?", "q_b": "In the video, did I pick up the pen?", "q_rev": "In the video, did I turn the page after picking up the pen?", "note": "q_rev repeated q's order"}
+{"qid": 553, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was I indoors?", "q_b": "In the video, was writing in the book shown?", "q_rev": "In the video, was writing in the book shown before I was indoors?", "note": "garbled grammar; q_rev repeated q's order"}
+{"qid": 559, "parts_ok": true, "rev_ok": false, "issue": "none", "q_a": "In the video, did the person open the book?", "q_b": "In the video, did the person sit down?", "q_rev": "In the video, did the person open the book after sitting down?", "note": "q_rev repeated q's order"}
+{"qid": 560, "parts_ok": false, "rev_ok": true, "issue": "state", "q_a": "In the video, was the book closed?", "q_b": "In the video, did the person start writing?", "q_rev": "In the video, did the person start writing before the book was closed?", "note": "q_a contained the order clause"}
+{"qid": 562, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 563, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 564, "parts_ok": false, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I remove the cap of the pen?", "q_b": "In the video, did I start to write?", "q_rev": "In the video, did I remove the cap of the pen before starting to write?", "note": "parts contained the order clause; q_rev was logically equivalent to q"}
+{"qid": 565, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 566, "parts_ok": false, "rev_ok": true, "issue": "state", "q_a": "In the video, was the pen visible?", "q_b": "In the video, did writing begin?", "q_rev": "In the video, did writing begin before the pen became visible?", "note": "parts contained the order clause"}
+{"qid": 576, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 577, "parts_ok": false, "rev_ok": true, "issue": "state", "q_a": "In the video, was the pen in my right hand?", "q_b": "In the video, did I start writing in the book?", "q_rev": "In the video, did I start writing in the book before the pen was in my right hand?", "note": "q_a contained the order clause"}
+{"qid": 578, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 579, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 581, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 582, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 597, "parts_ok": false, "rev_ok": false, "issue": "vague", "q_a": "In the video, did I write?", "q_b": "In the video, was I in the apartment?", "q_rev": "In the video, did the writing happen in the apartment?", "note": "not an order question; q_rev rewritten as the location complement"}
+{"qid": 598, "parts_ok": true, "rev_ok": true, "issue": "vague"}
+{"qid": 599, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 600, "parts_ok": false, "rev_ok": false, "issue": "vague", "q_a": "In the video, did I write in the book?", "q_b": "In the video, did I use a pen?", "q_rev": "In the video, was all writing in the book done with a pen?", "note": "not an order question; q_rev rewritten as the complement"}
+{"qid": 601, "parts_ok": false, "rev_ok": true, "issue": "state", "q_a": "In the video, was the book closed?", "q_b": "In the video, did writing commence?", "q_rev": "In the video, did writing commence before the book closed?", "note": "q_a contained the order clause"}
+{"qid": 603, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 604, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 614, "parts_ok": false, "rev_ok": true, "issue": "state", "q_a": "In the video, was the book closed?", "q_b": "In the video, did I begin writing?", "q_rev": "In the video, did I begin writing before the book was closed?", "note": "parts contained the order clause"}
+{"qid": 615, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 616, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 617, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 620, "parts_ok": true, "rev_ok": false, "issue": "state", "q_a": "In the video, did I write?", "q_b": "In the video, was the book closed?", "q_rev": "In the video, did I write after the book was closed?", "note": "q_rev repeated q's order"}
+{"qid": 621, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 631, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 632, "parts_ok": true, "rev_ok": false, "issue": "state", "q_a": "In the video, did I hold the pen in the hand?", "q_b": "In the video, did I open the book?", "q_rev": "In the video, did I hold the pen in the hand after the book was opened?", "note": "q_rev repeated q's order"}
+{"qid": 633, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 637, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 638, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 639, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 648, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 650, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 651, "parts_ok": true, "rev_ok": false, "issue": "state", "q_a": "In the video, was I seated?", "q_b": "In the video, was I writing in the book?", "q_rev": "In the video, was I standing while writing in the book?", "note": "'while' question, not an order; q_rev was a paraphrase of q"}
+{"qid": 652, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I finish writing?", "q_b": "In the video, did I turn the page?", "q_rev": "In the video, did I finish writing after turning the page?", "note": "q_rev repeated q's order"}
+{"qid": 653, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 654, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 663, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I sit at the desk?", "q_b": "In the video, did I use the pen?", "q_rev": "In the video, did I sit at the desk after using the pen?", "note": "q_rev repeated q's order"}
+{"qid": 671, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 672, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, did the conversation with a woman happen?", "q_b": "In the video, was I in an apartment?", "q_rev": "In the video, was I in an apartment before the conversation with a woman happened?", "note": "garbled 'was being in an apartment'"}
+{"qid": 673, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I use the pen?", "q_b": "In the video, did I enter the apartment?", "q_rev": "In the video, did I enter the apartment before using the pen?", "note": "parts contained the order clause"}
+{"qid": 694, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 704, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 705, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 706, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 707, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 708, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I scrape the wall?", "q_b": "In the video, did I smooth the surface?", "q_rev": "In the video, did I scrape the wall after smoothing the surface?", "note": "q_rev repeated q's order"}
+{"qid": 709, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 710, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I smooth the surface?", "q_b": "In the video, did I stretch the ladder?", "q_rev": "In the video, did I smooth the surface after stretching the ladder?", "note": "q_rev repeated q's order"}
+{"qid": 723, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 724, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 726, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 727, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 728, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 729, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 737, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 738, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 739, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I use the paint scraper?", "q_b": "In the video, did I use the planer?", "q_rev": "In the video, did I use the planer on any surface before using the paint scraper?", "note": "parts contained the order clause"}
+{"qid": 740, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I remove paint from the window frame?", "q_b": "In the video, did I smooth the surface?", "q_rev": "In the video, did I remove paint from the window frame after smoothing the surface?", "note": "q_rev repeated q's order"}
+{"qid": 745, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 746, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 755, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 756, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did the hand touch the window frame?", "q_b": "In the video, did the hand use the scraper?", "q_rev": "In the video, did the hand use the scraper before touching the window frame?", "note": "parts contained the order clause"}
+{"qid": 757, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 758, "parts_ok": true, "rev_ok": false, "issue": "state", "q_a": "In the video, did the window frame appear?", "q_b": "In the video, was the scraper in motion?", "q_rev": "In the video, was the scraper in motion before the window frame appeared?", "note": "garbled q_rev"}
+{"qid": 759, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 760, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 761, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 777, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 778, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did the scraping of a surface happen?", "q_b": "In the video, was the surface smoothened?", "q_rev": "In the video, was the surface smoothened after the surface was scraped?", "note": "'it' had no referent"}
+{"qid": 781, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 782, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 783, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, was the window frame scraped?", "q_b": "In the video, were any tools used?", "q_rev": "In the video, was any tool used before the window frame was scraped?", "note": "parts contained the order clause; scraping itself uses a tool, so q is ill-posed"}
+{"qid": 791, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 793, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 800, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 801, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 802, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 804, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 805, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 806, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 818, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I scrape?", "q_b": "In the video, did I smooth with a planer?", "q_rev": "In the video, did I smooth with a planer before scraping?", "note": "parts contained the order clause"}
+{"qid": 819, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was the house exterior shown?", "q_b": "In the video, did I scrape the surface?", "q_rev": "In the video, was the house exterior shown after the surface was scraped?", "note": "q_rev repeated q's order; 'did I show' changed the event"}
+{"qid": 821, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 822, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, did I scrape?", "q_b": "In the video, was I outdoors?", "q_rev": "In the video, did the scraping happen indoors?", "note": "not an order question; q_rev was identical to q, rewritten as the location complement"}
+{"qid": 823, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I smoothen the surface?", "q_b": "In the video, did I scrape the surface?", "q_rev": "In the video, did I smoothen the surface after scraping it?", "note": "q_rev repeated q's order"}
+{"qid": 824, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I scrape?", "q_b": "In the video, did I stand up?", "q_rev": "In the video, did I stand up before scraping?", "note": "q_a contained the order clause"}
+{"qid": 836, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 837, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 838, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 839, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I scrape the surface?", "q_b": "In the video, did I smoothen the surface with a planer?", "q_rev": "In the video, did I smoothen the surface with a planer before scraping the surface?", "note": "'it' had no referent"}
+{"qid": 840, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 843, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 844, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 845, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 846, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 858, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 859, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I stare at the wood surface?", "q_b": "In the video, did the unwanted cover get removed?", "q_rev": "In the video, did I stare at the wood surface after the unwanted cover was removed?", "note": "q_rev repeated q's order"}
+{"qid": 860, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 861, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was I outside?", "q_b": "In the video, did I stare at the wood surface?", "q_rev": "In the video, was I inside when I stared at the wood surface?", "note": "'when' question, not an order; 'go outside' changed the event"}
+{"qid": 863, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 864, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 865, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 879, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 880, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I remove the unwanted cover?", "q_b": "In the video, did I rub the wood surface?", "q_rev": "In the video, did I remove the unwanted cover after rubbing the wood surface?", "note": "q_rev repeated q's order"}
+{"qid": 881, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 884, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 885, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 886, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 887, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 899, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 900, "parts_ok": true, "rev_ok": false, "issue": "state", "q_a": "In the video, did I remove unwanted cover from the surface?", "q_b": "In the video, did I hold the scraper?", "q_rev": "In the video, did I remove unwanted cover from the surface after holding the scraper?", "note": "q_rev repeated q's order"}
+{"qid": 901, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 902, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 907, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 908, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 909, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 931, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 932, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I cook the food?", "q_b": "In the video, did I open the door?", "q_rev": "In the video, did I open the door before cooking the food?", "note": "parts contained the order clause"}
+{"qid": 933, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I cut onions?", "q_b": "In the video, did I pour oil in the pan?", "q_rev": "In the video, did I cut onions after pouring oil in the pan?", "note": "q_rev repeated q's order"}
+{"qid": 934, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 942, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 943, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I clean the counter?", "q_b": "In the video, did the food cook?", "q_rev": "In the video, did I clean the counter after the food was cooked?", "note": "q_rev repeated q's order"}
+{"qid": 947, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 963, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 964, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 965, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I hand roll?", "q_b": "In the video, did I roll the dough with a rolling pin?", "q_rev": "In the video, did I hand roll the dough after rolling it with a rolling pin?", "note": "q_rev repeated q's order"}
+{"qid": 966, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 967, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 971, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 972, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I roll the dough?", "q_b": "In the video, did I dip the dough in flour?", "q_rev": "In the video, did I dip the dough in flour before rolling the dough?", "note": "'it' had no referent"}
+{"qid": 973, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 985, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I cut the dough?", "q_b": "In the video, did I roll the dough with hands?", "q_rev": "In the video, was the dough rolled with hands before it was cut?", "note": "parts contained the order clause"}
+{"qid": 986, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 987, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 988, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I dip the dough in flour?", "q_b": "In the video, did I roll the dough with a roller?", "q_rev": "In the video, did I dip the dough in flour after rolling it with a roller?", "note": "q_rev repeated q's order"}
+{"qid": 992, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 993, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 994, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 995, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I roll the dough with my hands?", "q_b": "In the video, did I cook food?", "q_rev": "In the video, did I roll the dough with my hands after cooking food?", "note": "q_rev repeated q's order"}
+{"qid": 996, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did the dough get cut?", "q_b": "In the video, was the counter cleaned?", "q_rev": "In the video, was the dough cut after the counter was cleaned?", "note": "q_rev repeated q's order"}
+{"qid": 1012, "parts_ok": false, "rev_ok": false, "issue": "repeated", "q_a": "In the video, was the flat bread prepared?", "q_b": "In the video, was the roti roasted?", "q_rev": "In the video, was the roti roasted before the flat bread was prepared?", "note": "garbled grammar in all three"}
+{"qid": 1013, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1014, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1017, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I put the roti inside?", "q_b": "In the video, was the pot closed?", "q_rev": "In the video, did I put the roti inside after the pot was closed?", "note": "q_rev repeated q's order"}
+{"qid": 1018, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1032, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1041, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1042, "parts_ok": false, "rev_ok": true, "issue": "state", "q_a": "In the video, did I serve food to a group of people?", "q_b": "In the video, was there a roadside food stall scene?", "q_rev": "In the video, did the roadside food stall scene happen before I served food to a group of people?", "note": "parts contained the order clause"}
+{"qid": 1043, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1044, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1049, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did food get served at the roadside stall?", "q_b": "In the video, did food get served at the food tent?", "q_rev": "In the video, was food served at the food tent before the roadside stall?", "note": "garbled q_rev"}
+{"qid": 1057, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1059, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1060, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1068, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1069, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1070, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1071, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1072, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1083, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1084, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1095, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1096, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1100, "parts_ok": false, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did the serving of potato balls happen?", "q_b": "In the video, was gruel served in foam plates?", "q_rev": "In the video, was gruel served in foam plates before the serving of potato balls?", "note": "garbled 'did the gruel in foam plates happen'"}
+{"qid": 1101, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was the food tent shown?", "q_b": "In the video, did I interact with the group of people?", "q_rev": "In the video, did I interact with the group of people before the food tent scene?", "note": "'visit the food tent' changed a scene into an action"}
+{"qid": 1113, "parts_ok": true, "rev_ok": false, "issue": "repeated", "q_a": "In the video, did I interact with the group of people?", "q_b": "In the video, was the gruel served?", "q_rev": "In the video, did I interact with the group of people after the gruel was served?", "note": "q_rev repeated q's order"}
+{"qid": 1114, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1115, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I sell food?", "q_b": "In the video, did I prepare food in the kiosk?", "q_rev": "In the video, did I prepare food in the kiosk before I sold food?", "note": "'it' had no referent"}
+{"qid": 1116, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1118, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1147, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1148, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1165, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1166, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was I indoors?", "q_b": "In the video, did I go to the field?", "q_rev": "In the video, did I go to the field before I was indoors?", "note": "'go indoors' changed a state into an action"}
+{"qid": 1173, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1174, "parts_ok": true, "rev_ok": true, "issue": "vague"}
+{"qid": 1177, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1178, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1179, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1180, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1192, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1194, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1255, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1256, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1257, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was I in the house?", "q_b": "In the video, did I sit on the couch?", "q_rev": "In the video, did I sit on the couch before I was in the house?", "note": "'go into the house' changed a state into an action"}
+{"qid": 1258, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1259, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1271, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1272, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1273, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was I sitting on the couch?", "q_b": "In the video, did I raise my hands?", "q_rev": "In the video, did I raise my hands before I was sitting on the couch?", "note": "'sit on the couch' changed a state into an action"}
+{"qid": 1274, "parts_ok": true, "rev_ok": false, "issue": "state", "q_a": "In the video, did I sit on the couch?", "q_b": "In the video, did I use the tablet?", "q_rev": "In the video, did I sit on the couch after using the tablet?", "note": "q_rev repeated q's order"}
+{"qid": 1277, "parts_ok": true, "rev_ok": false, "issue": "state", "q_a": "In the video, did I sit on the couch?", "q_b": "In the video, did I use the tablet?", "q_rev": "In the video, did I sit on the couch after using the tablet?", "note": "q_rev repeated q's order"}
+{"qid": 1278, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 1279, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1289, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1290, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1291, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was I already seated on the couch?", "q_b": "In the video, did I use the tablet?", "q_rev": "In the video, did I use the tablet before I was seated on the couch?", "note": "ungrammatical q_a and q_rev"}
+{"qid": 1292, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1295, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1296, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1297, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1310, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1311, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1312, "parts_ok": true, "rev_ok": true, "issue": "none"}
+{"qid": 1315, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1316, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1317, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1334, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1335, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1336, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1351, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1352, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1353, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1358, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1359, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1360, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1372, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1373, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1377, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1386, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1387, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1388, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1389, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1390, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1391, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1392, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1393, "parts_ok": false, "rev_ok": true, "issue": "repeated", "q_a": "In the video, did I operate the phone?", "q_b": "In the video, did I make coffee?", "q_rev": "In the video, did I make coffee before operating the phone?", "note": "parts contained the order clause"}
+{"qid": 1408, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1423, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1424, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1433, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1434, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1435, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1436, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1439, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1445, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1446, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1447, "parts_ok": false, "rev_ok": false, "issue": "repeated", "q_a": "In the video, was the wood arrangement completed?", "q_b": "In the video, did the Jenga tower get built?", "q_rev": "In the video, was the Jenga tower built before the wood arrangement was completed?", "note": "q_a dropped 'completed'; the two events may be the same thing"}
+{"qid": 1450, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1451, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1459, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, did I interact with others?", "q_b": "In the video, was I at the office?", "q_rev": "In the video, was I at the office after interacting with others?", "note": "garbled 'did I being at the office'"}
+{"qid": 1460, "parts_ok": true, "rev_ok": true, "issue": "state"}
+{"qid": 1462, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1463, "parts_ok": true, "rev_ok": true, "issue": "repeated"}
+{"qid": 1464, "parts_ok": false, "rev_ok": false, "issue": "state", "q_a": "In the video, was I at the office?", "q_b": "In the video, did I play with the Jenga blocks?", "q_rev": "In the video, did I play with the Jenga blocks before I was at the office?", "note": "'go to the office' changed a state into an action"}

@@ -1,0 +1,26 @@
+10332 samples; per-process on-CPU Python time (cores = samples / (20 Hz x 78 s)):
+  api server    5.60 cores  (8 processes)
+  engine core   0.84 cores  (1 processes)
+  other         0.14 cores  (5 processes)
+
+engine core: 0.84 cores of Python; inclusive share by activity:
+   83.0%  torch ops (host side)
+   76.3%  msgspec / serialization
+   58.1%  model runner: execute_model
+   48.8%  multimodal: gather/encoder inputs
+    3.6%  engine core: send outputs (serialize)
+    1.4%  engine core: process input queue (deserialize requests)
+    0.8%  scheduler.schedule
+    0.7%  model runner: sample_tokens
+    0.6%  scheduler.update_from_output
+    0.2%  model runner: prepare_inputs
+
+engine core: innermost vLLM frame (top 8)
+   33.4%  embed_multimodal (vllm/model_executor/models/qwen3_vl.py:2913)
+    3.9%  _reduce_data (vllm/multimodal/inputs.py:605)
+    3.1%  get_processor (vllm/transformers_utils/processor.py:239)
+    2.4%  get_video_repl (vllm/model_executor/models/qwen3_vl.py:1661)
+    2.0%  __call__ (vllm/compilation/cuda_graph.py:313)
+    1.6%  _patch_inductor_fallback_allow_list (vllm/env_override.py:835)
+    1.4%  compute_retention_mask (vllm/multimodal/video_prune/evs.py:70)
+    1.4%  init_device (vllm/v1/worker/gpu_worker.py:412)

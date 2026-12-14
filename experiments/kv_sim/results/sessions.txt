@@ -1,0 +1,50 @@
+K5: many long-memory sessions (live assistants, or interactive questions on camera feeds). Each session keeps
+ the last M tokens of its video (86 per second; M = 6K is about 70 s, 16K about 3 min, the budgets streaming-memory
+ methods use) and gets questions at random (Poisson) times. A question needs the session's whole memory: if its KV
+ is kept, only the frames since the last question are encoded and appended; otherwise the memory is re-encoded and
+ re-prefilled (no encoder-output cache, as in stock vLLM). Each answer decodes 50 tokens. The oracle knows each
+ session's next question time; LRU does not.
+
+== memory 6000 tokens (70 s of video), 1 question(s) per session per minute
+  recompute every question                766 sessions
+  keep KV, LRU (stock vLLM)               902 sessions  (16% hit, 0% load)
+  keep KV, LRU + CPU memory              1015 sessions  (14% hit, 22% load)
+  keep KV, oracle                        1151 sessions  (45% hit, 0% load)
+  keep KV, oracle + CPU memory           1190 sessions  (44% hit, 9% load)
+  keep KV, LRU, FP8 KV                   1034 sessions  (31% hit, 0% load)
+  keep KV, LRU + CPU memory, FP8 KV      1210 sessions  (26% hit, 34% load)
+  keep KV, oracle + CPU memory, FP8 KV   1269 sessions  (61% hit, 6% load)
+  unlimited memory                       1269 sessions  (69% hit, 0% load)
+
+== memory 6000 tokens (70 s of video), 6 question(s) per session per minute
+  recompute every question                127 sessions
+  keep KV, LRU (stock vLLM)               261 sessions  (55% hit, 0% load)
+  keep KV, LRU + CPU memory               551 sessions  (26% hit, 66% load)
+  keep KV, oracle                         376 sessions  (72% hit, 0% load)
+  keep KV, oracle + CPU memory            590 sessions  (60% hit, 32% load)
+  keep KV, LRU, FP8 KV                    417 sessions  (77% hit, 0% load)
+  keep KV, LRU + CPU memory, FP8 KV       785 sessions  (41% hit, 59% load)
+  keep KV, oracle + CPU memory, FP8 KV    785 sessions  (75% hit, 25% load)
+  unlimited memory                        785 sessions  (100% hit, 0% load)
+
+== memory 16000 tokens (186 s of video), 1 question(s) per session per minute
+  recompute every question                259 sessions
+  keep KV, LRU (stock vLLM)               293 sessions  (12% hit, 0% load)
+  keep KV, LRU + CPU memory               378 sessions  (10% hit, 35% load)
+  keep KV, oracle                         388 sessions  (36% hit, 0% load)
+  keep KV, oracle + CPU memory            449 sessions  (34% hit, 21% load)
+  keep KV, LRU, FP8 KV                    349 sessions  (28% hit, 0% load)
+  keep KV, LRU + CPU memory, FP8 KV       508 sessions  (19% hit, 52% load)
+  keep KV, oracle + CPU memory, FP8 KV    590 sessions  (51% hit, 25% load)
+  unlimited memory                        756 sessions  (96% hit, 0% load)
+
+== memory 16000 tokens (186 s of video), 6 question(s) per session per minute
+  recompute every question                 42 sessions
+  keep KV, LRU (stock vLLM)                76 sessions  (44% hit, 0% load)
+  keep KV, LRU + CPU memory               202 sessions  (17% hit, 68% load)
+  keep KV, oracle                         111 sessions  (64% hit, 0% load)
+  keep KV, oracle + CPU memory            218 sessions  (48% hit, 39% load)
+  keep KV, LRU, FP8 KV                    137 sessions  (73% hit, 0% load)
+  keep KV, LRU + CPU memory, FP8 KV       388 sessions  (26% hit, 70% load)
+  keep KV, oracle + CPU memory, FP8 KV    402 sessions  (60% hit, 36% load)
+  unlimited memory                        620 sessions  (100% hit, 0% load)

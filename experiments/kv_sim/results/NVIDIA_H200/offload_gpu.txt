@@ -1,0 +1,7 @@
+NVIDIA H200; Qwen3-VL-2B; [gpu] KV pool 1066800 tokens; per round 688 new + 50 question tokens, answer 1; 6 rounds, first 2 dropped
+M=  6000 fit      sessions   88 |      7.7 ms/question | from cache 0.85
+M=  6000 cycle    sessions  267 |     27.4 ms/question | from cache 0.21
+M= 16000 fit      sessions   33 |     18.9 ms/question | from cache 0.95
+M= 16000 cycle    sessions  101 |    125.0 ms/question | from cache 0.00
+M= 40000 fit      sessions   13 |     44.6 ms/question | from cache 0.98
+M= 40000 cycle    sessions   41 |    509.2 ms/question | from cache 0.00

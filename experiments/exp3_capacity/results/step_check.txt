@@ -1,0 +1,14 @@
+NVIDIA_H200 Qwen3-VL-2B  alert    load 0.50: n= 335 batch p50     2 | wall/pred p50 0.96 [p25 0.95, p75 1.40] | kernel time/pred p50 0.78 | pred p50 2.30 ms
+NVIDIA_H200 Qwen3-VL-2B  alert    load 0.90: n=  21 batch p50    14 | wall/pred p50 1.09 [p25 1.05, p75 1.36] | kernel time/pred p50 0.88 | pred p50 2.54 ms
+NVIDIA_H200 Qwen3-VL-2B  detailed load 0.50: n=2222 batch p50     6 | wall/pred p50 1.06 [p25 0.99, p75 1.07] | kernel time/pred p50 0.91 | pred p50 2.75 ms
+NVIDIA_H200 Qwen3-VL-2B  detailed load 0.90: n=1387 batch p50    16 | wall/pred p50 1.06 [p25 1.02, p75 1.09] | kernel time/pred p50 0.98 | pred p50 3.56 ms
+NVIDIA_H200 Qwen3-VL-8B  alert    load 0.50: n= 358 batch p50     3 | wall/pred p50 1.00 [p25 0.99, p75 1.04] | kernel time/pred p50 0.88 | pred p50 5.48 ms
+NVIDIA_H200 Qwen3-VL-8B  alert    load 0.90: n= 181 batch p50     4 | wall/pred p50 1.00 [p25 0.96, p75 1.03] | kernel time/pred p50 0.89 | pred p50 5.51 ms
+NVIDIA_L4   Qwen3-VL-2B  alert    load 0.50: n= 206 batch p50     1 | wall/pred p50 1.01 [p25 1.00, p75 1.05] | kernel time/pred p50 0.84 | pred p50 15.14 ms
+NVIDIA_L4   Qwen3-VL-2B  alert    load 0.90: n=  44 batch p50     3 | wall/pred p50 1.09 [p25 1.08, p75 1.09] | kernel time/pred p50 0.92 | pred p50 15.84 ms
+NVIDIA_L4   Qwen3-VL-2B  detailed load 0.50: n= 316 batch p50     4 | wall/pred p50 1.01 [p25 1.01, p75 1.01] | kernel time/pred p50 0.88 | pred p50 20.48 ms
+NVIDIA_L4   Qwen3-VL-2B  detailed load 0.90: n= 118 batch p50    20 | wall/pred p50 1.03 [p25 1.02, p75 1.03] | kernel time/pred p50 0.96 | pred p50 43.24 ms
+NVIDIA_L4   Qwen3-VL-4B  alert    load 0.50: n= 113 batch p50     2 | wall/pred p50 1.00 [p25 1.00, p75 1.01] | kernel time/pred p50 0.91 | pred p50 34.64 ms
+NVIDIA_L4   Qwen3-VL-4B  alert    load 0.90: n=   9 batch p50    10 | wall/pred p50 1.03 [p25 1.03, p75 1.03] | kernel time/pred p50 0.95 | pred p50 38.21 ms
+NVIDIA_L4   Qwen3-VL-4B  detailed load 0.50: n= 165 batch p50     4 | wall/pred p50 1.00 [p25 0.99, p75 1.00] | kernel time/pred p50 0.92 | pred p50 41.07 ms
+NVIDIA_L4   Qwen3-VL-4B  detailed load 0.90: n= 114 batch p50    10 | wall/pred p50 0.99 [p25 0.99, p75 0.99] | kernel time/pred p50 0.93 | pred p50 52.04 ms

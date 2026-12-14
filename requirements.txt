@@ -1,0 +1,11 @@
+# The one venv for this repo: vLLM serving, benchmarks, analysis, figures and host profiling.
+# vLLM 0.34 since 2026-12-01 (results before that used 0.29.0 / torch 2.13 / transformers 5.12.1; CUDA 13 builds need
+# NVIDIA driver >= 580). torch, transformers and flashinfer follow vLLM's own pins.
+#   uv venv .venv -p /usr/bin/python3.12 && uv pip install --python .venv/bin/python -r requirements.txt
+vllm==0.34.0
+nvtx==0.2.15          # NVTX step markers (common/vllm_patches, NVTX_STEPS=1)
+nvidia-ml-py          # GPU utilization sampling in exp3_capacity/profile.py
+psutil
+matplotlib            # figures (decode_anatomy, kv_serve, kv_sim)
+py-spy                # exp3_capacity/run_host_check.sh
+pytest==9.2.0         # CPU tests of common/vllm_ext (pytest common/vllm_ext/tests)

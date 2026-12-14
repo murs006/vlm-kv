@@ -1,0 +1,409 @@
+{"qid": 20, "q_fwd": "In the video, did I open the cabinet before wrapping the sauce in flat bread?", "q_rev": "In the video, did I wrap the sauce in flat bread before opening the cabinet?"}
+{"qid": 21, "q_fwd": "In the video, did I cut vegetables before operating the heat regulator on the cooker?", "q_rev": "In the video, did I operate the heat regulator on the cooker before cutting vegetables?"}
+{"qid": 22, "q_fwd": "In the video, did I open the drawer before chopping the vegetables?", "q_rev": "In the video, did I chop the vegetables before opening the drawer?"}
+{"qid": 23, "q_fwd": "In the video, did I wrap sauce in flat bread after cutting vegetables?", "q_rev": "In the video, did I cut vegetables after wrapping sauce in flat bread?"}
+{"qid": 24, "q_fwd": "In the video, did I open the cabinet before chopping the vegetables?", "q_rev": "In the video, did I chop the vegetables before opening the cabinet?"}
+{"qid": 37, "q_fwd": "In the video, were vegetables cut before I operated the heat regulator?", "q_rev": "In the video, was the heat regulator operated before I cut vegetables?"}
+{"qid": 38, "q_fwd": "In the video, did I roll sauce in flatbreads after cutting tomatoes?", "q_rev": "In the video, did I cut tomatoes after rolling sauce in flatbreads?"}
+{"qid": 39, "q_fwd": "In the video, did I open the drawers before using the mobile phone?", "q_rev": "In the video, did I use the mobile phone before opening the drawers?"}
+{"qid": 40, "q_fwd": "In the video, did I operate the heat regulator before rolling sauce in flatbreads?", "q_rev": "In the video, did I roll sauce in flatbreads before operating the heat regulator?"}
+{"qid": 45, "q_fwd": "In the video, did I open the cabinet before chopping the vegetables?", "q_rev": "In the video, did I chop the vegetables before opening the cabinet?"}
+{"qid": 46, "q_fwd": "In the video, did I operate the heat regulator after chopping vegetables?", "q_rev": "In the video, did I chop vegetables after operating the heat regulator?"}
+{"qid": 47, "q_fwd": "In the video, did I wrap sauce in flat bread before cutting vegetables?", "q_rev": "In the video, did I cut vegetables before wrapping sauce in flat bread?"}
+{"qid": 48, "q_fwd": "In the video, did I use the mobile phone before opening drawers?", "q_rev": "In the video, did I open drawers before using the mobile phone?"}
+{"qid": 65, "q_fwd": "In the video, did I operate the mobile phone before rolling sauce in flat breads?", "q_rev": "In the video, did I roll sauce in flat breads before operating the mobile phone?"}
+{"qid": 66, "q_fwd": "In the video, did I cut the tomatoes before preparing the shawarma?", "q_rev": "In the video, did I prepare the shawarma before cutting the tomatoes?"}
+{"qid": 67, "q_fwd": "In the video, did I prepare the shawarma before cutting the tomatoes?", "q_rev": "In the video, did I cut the tomatoes before preparing the shawarma?"}
+{"qid": 68, "q_fwd": "In the video, did I roll sauce in flat breads after cutting tomatoes?", "q_rev": "In the video, did I cut tomatoes after rolling sauce in flat breads?"}
+{"qid": 69, "q_fwd": "In the video, did I operate the mobile phone after preparing the shawarma?", "q_rev": "In the video, did I prepare the shawarma after operating the mobile phone?"}
+{"qid": 73, "q_fwd": "In the video, did I open the kitchen drawers before cutting vegetables?", "q_rev": "In the video, did I cut vegetables before opening the kitchen drawers?"}
+{"qid": 74, "q_fwd": "In the video, did I cook the shawarma before regulating the cooker's heat?", "q_rev": "In the video, did I regulate the cooker's heat before cooking the shawarma?"}
+{"qid": 75, "q_fwd": "In the video, did I operate the mobile phone after rolling the sauce in flatbreads?", "q_rev": "In the video, did I roll the sauce in flatbreads after operating the mobile phone?"}
+{"qid": 76, "q_fwd": "In the video, did I do heat regulation before cutting tomatoes with a knife?", "q_rev": "In the video, did I cut tomatoes with a knife before doing heat regulation?"}
+{"qid": 84, "q_fwd": "In the video, did I add the shawarma filling to the bread before wrapping the bread?", "q_rev": "In the video, did I wrap the bread before adding the shawarma filling to the bread?"}
+{"qid": 85, "q_fwd": "In the video, did I chop vegetables before heating the pan?", "q_rev": "In the video, did I heat the pan before chopping vegetables?"}
+{"qid": 86, "q_fwd": "In the video, did I turn off the stove before removing the pan from heat?", "q_rev": "In the video, did I remove the pan from heat before turning off the stove?"}
+{"qid": 87, "q_fwd": "In the video, did I place the bread on the pan before adding fillings?", "q_rev": "In the video, did I add fillings before placing the bread on the pan?"}
+{"qid": 88, "q_fwd": "In the video, did I serve the shawarma before adding sauce?", "q_rev": "In the video, did I add sauce before serving the shawarma?"}
+{"qid": 92, "q_fwd": "In the video, did I add the sauce to the flat bread before cutting the tomatoes?", "q_rev": "In the video, did I cut the tomatoes before adding the sauce to the flat bread?"}
+{"qid": 93, "q_fwd": "In the video, did the person operate the mobile phone after rolling the sauce in the flat breads?", "q_rev": "In the video, did the person roll the sauce in the flat breads after operating the mobile phone?"}
+{"qid": 94, "q_fwd": "In the video, did I prepare the shawarma before I cut the tomatoes with a knife?", "q_rev": "In the video, did I cut the tomatoes with a knife before I prepared the shawarma?"}
+{"qid": 95, "q_fwd": "In the video, did rolling the sauce happen before the shawarma preparation?", "q_rev": "In the video, did the shawarma preparation happen before rolling the sauce?"}
+{"qid": 96, "q_fwd": "In the video, did I use the flat bread before operating the mobile phone?", "q_rev": "In the video, did I operate the mobile phone before using the flat bread?"}
+{"qid": 104, "q_fwd": "In the video, did I add the meat to the shawarma wrap before chopping the herbs?", "q_rev": "In the video, did I chop the herbs before adding the meat to the shawarma wrap?"}
+{"qid": 105, "q_fwd": "In the video, did I prepare the shawarma wrap before chopping the vegetables?", "q_rev": "In the video, did I chop the vegetables before preparing the shawarma wrap?"}
+{"qid": 106, "q_fwd": "In the video, did I chop herbs after I mixed vegetables in the bowl?", "q_rev": "In the video, did I mix vegetables in the bowl after I chopped herbs?"}
+{"qid": 107, "q_fwd": "In the video, did I cook the shawarma meat before cutting the vegetables?", "q_rev": "In the video, did I cut the vegetables before cooking the shawarma meat?"}
+{"qid": 110, "q_fwd": "In the video, did I place the meat on the bread before adding vegetables?", "q_rev": "In the video, did I add vegetables before placing the meat on the bread?"}
+{"qid": 111, "q_fwd": "In the video, did I toast the bread before spreading the meat on the bread?", "q_rev": "In the video, did I spread the meat on the bread before toasting the bread?"}
+{"qid": 112, "q_fwd": "In the video, was the chopping of vegetables shown before the frying of meat?", "q_rev": "In the video, was the frying of meat shown before the chopping of vegetables?"}
+{"qid": 113, "q_fwd": "In the video, did I add condiments after placing the meat on the bread?", "q_rev": "In the video, did I place the meat on the bread after adding condiments?"}
+{"qid": 130, "q_fwd": "In the video, did I prepare the shawarma after washing the vegetables?", "q_rev": "In the video, did I wash the vegetables after preparing the shawarma?"}
+{"qid": 131, "q_fwd": "In the video, did I chop the parsley before assembling the shawarma?", "q_rev": "In the video, did I assemble the shawarma before chopping the parsley?"}
+{"qid": 132, "q_fwd": "In the video, did I cut tomatoes before marinating the meat?", "q_rev": "In the video, did I marinate the meat before cutting tomatoes?"}
+{"qid": 133, "q_fwd": "In the video, was the garlic crushed before the tzatziki sauce was mixed?", "q_rev": "In the video, was the tzatziki sauce mixed before the garlic was crushed?"}
+{"qid": 134, "q_fwd": "In the video, did I shred the lettuce after spreading hummus on the bread?", "q_rev": "In the video, did I spread hummus on the bread after shredding the lettuce?"}
+{"qid": 140, "q_fwd": "In the video, did I add shawarma to the pita before chopping the herbs in the kitchen?", "q_rev": "In the video, did I chop the herbs in the kitchen before adding shawarma to the pita?"}
+{"qid": 141, "q_fwd": "In the video, did I chop the herbs before cooking the shawarma?", "q_rev": "In the video, did I cook the shawarma before chopping the herbs?"}
+{"qid": 142, "q_fwd": "In the video, did I prepare the pita before any cooking started?", "q_rev": "In the video, did any cooking start before I prepared the pita?"}
+{"qid": 143, "q_fwd": "In the video, did I put the pan on the stove before chopping the herbs?", "q_rev": "In the video, did I chop the herbs before putting the pan on the stove?"}
+{"qid": 163, "q_fwd": "In the video, was the refrigerator opened before the cheese was retrieved?", "q_rev": "In the video, was the cheese retrieved before the refrigerator was opened?"}
+{"qid": 164, "q_fwd": "In the video, was the kitchen light turned on after I entered the room?", "q_rev": "In the video, did I enter the room after the kitchen light was turned on?"}
+{"qid": 165, "q_fwd": "In the video, did I start preparing shawarma before setting the ingredients on the counter?", "q_rev": "In the video, did I set the ingredients on the counter before starting preparing shawarma?"}
+{"qid": 166, "q_fwd": "In the video, was the tree decorated before I began cooking?", "q_rev": "In the video, did I begin cooking before the tree was decorated?"}
+{"qid": 180, "q_fwd": "In the video, did I pour the heavy whipping cream before cracking the eggs?", "q_rev": "In the video, did I crack the eggs before pouring the heavy whipping cream?"}
+{"qid": 181, "q_fwd": "In the video, did I add the flour to the bowl before cracking the eggs?", "q_rev": "In the video, did I crack the eggs before adding the flour to the bowl?"}
+{"qid": 186, "q_fwd": "In the video, was the egg cracked into the bowl before the cream was poured?", "q_rev": "In the video, was the cream poured before the egg was cracked into the bowl?"}
+{"qid": 187, "q_fwd": "In the video, did the egg crate go back into the fridge after the eggs got cracked?", "q_rev": "In the video, did the eggs get cracked after the egg crate went back into the fridge?"}
+{"qid": 188, "q_fwd": "In the video, was the flour poured into the bowl after the egg is cracked?", "q_rev": "In the video, was the flour poured into the bowl before the egg is cracked?"}
+{"qid": 189, "q_fwd": "In the video, did the preparation of shawarma occur before the cream being poured into the cup?", "q_rev": "In the video, did the cream being poured into the cup occur before the preparation of shawarma?"}
+{"qid": 206, "q_fwd": "In the video, was the cream poured into a cup before the eggs were cracked?", "q_rev": "In the video, were the eggs cracked before the cream was poured into a cup?"}
+{"qid": 207, "q_fwd": "In the video, was the mixture stirred before the dough was brought out?", "q_rev": "In the video, was the dough brought out before the mixture was stirred?"}
+{"qid": 208, "q_fwd": "In the video, were the eggs whipped after the flour was poured?", "q_rev": "In the video, was the flour poured after the eggs were whipped?"}
+{"qid": 209, "q_fwd": "In the video, was sugar added to the mixture after the egg was whipped?", "q_rev": "In the video, was sugar added to the mixture before the egg was whipped?"}
+{"qid": 214, "q_fwd": "In the video, did I grate the cheese before cracking the eggs?", "q_rev": "In the video, did I crack the eggs before grating the cheese?"}
+{"qid": 215, "q_fwd": "In the video, did I pour the heavy whipping cream into a cup after pouring the flour?", "q_rev": "In the video, did I pour the flour after pouring the heavy whipping cream into a cup?"}
+{"qid": 216, "q_fwd": "In the video, did the dough come out of the fridge before the eggs got whipped?", "q_rev": "In the video, did the eggs get whipped before the dough came out of the fridge?"}
+{"qid": 217, "q_fwd": "In the video, did I add the sugar to the mixture before adding the vegetables?", "q_rev": "In the video, did I add the vegetables before adding the sugar to the mixture?"}
+{"qid": 218, "q_fwd": "In the video, did the mixture get stirred before the eggs got cracked?", "q_rev": "In the video, did the eggs get cracked before the mixture got stirred?"}
+{"qid": 234, "q_fwd": "In the video, did I place the dough on the board before stirring the mixture?", "q_rev": "In the video, did I stir the mixture before placing the dough on the board?"}
+{"qid": 235, "q_fwd": "In the video, was the doe taken out of the fridge before the rolling pin was used?", "q_rev": "In the video, was the rolling pin used before the doe was taken out of the fridge?"}
+{"qid": 237, "q_fwd": "In the video, did I pour heavy whipping cream before cracking eggs?", "q_rev": "In the video, did I crack eggs before pouring heavy whipping cream?"}
+{"qid": 238, "q_fwd": "In the video, did I roll the dough before stirring mixtures in bowls?", "q_rev": "In the video, did I stir mixtures in bowls before rolling the dough?"}
+{"qid": 239, "q_fwd": "In the video, did I place the dough on the board after pouring flour?", "q_rev": "In the video, did I pour flour after placing the dough on the board?"}
+{"qid": 250, "q_fwd": "In the video, did I fold the dough before trimming the rough edges?", "q_rev": "In the video, did I trim the rough edges before folding the dough?"}
+{"qid": 251, "q_fwd": "In the video, did I stir in the steel bowls after folding the dough?", "q_rev": "In the video, did I fold the dough after stirring in the steel bowls?"}
+{"qid": 254, "q_fwd": "In the video, did I roll the dough with a rolling pin before trimming its edges?", "q_rev": "In the video, did I trim its edges before rolling the dough with a rolling pin?"}
+{"qid": 255, "q_fwd": "In the video, did I fold the trimmed dough before stirring the mixture?", "q_rev": "In the video, did I stir the mixture before folding the trimmed dough?"}
+{"qid": 256, "q_fwd": "In the video, did I take out the dough from the fridge before preparing mixtures?", "q_rev": "In the video, did I prepare mixtures before taking out the dough from the fridge?"}
+{"qid": 279, "q_fwd": "In the video, was reshuffling the deck done before the cards were played?", "q_rev": "In the video, was playing the cards done before the deck was reshuffled?"}
+{"qid": 291, "q_fwd": "In the video, was the poker game started before I reshuffled the cards?", "q_rev": "In the video, were the cards reshuffled before I started the poker game?"}
+{"qid": 292, "q_fwd": "In the video, was the deck spread out on the floor after I picked a card?", "q_rev": "In the video, did I pick a card after the deck was spread out on the floor?"}
+{"qid": 293, "q_fwd": "In the video, did I shuffle the card before sitting on the floor?", "q_rev": "In the video, did I sit on the floor before shuffling the card?"}
+{"qid": 294, "q_fwd": "In the video, did I initiate the card game before sitting with the lady?", "q_rev": "In the video, did I sit with the lady before initiating the card game?"}
+{"qid": 298, "q_fwd": "In the video, did I play cards before shuffling them?", "q_rev": "In the video, did I shuffle them before playing cards?"}
+{"qid": 299, "q_fwd": "In the video, did I shuffle the cards before picking the cards?", "q_rev": "In the video, did I pick the cards before shuffling the cards?"}
+{"qid": 309, "q_fwd": "In the video, did I perform the card reshuffling before picking the cards?", "q_rev": "In the video, did I pick the cards before performing the card reshuffling?"}
+{"qid": 310, "q_fwd": "In the video, was the lady X present in the room before I reshuffled the cards?", "q_rev": "In the video, did I reshuffle the cards before the lady X was present in the room?"}
+{"qid": 311, "q_fwd": "In the video, did I play the cards before lady X picked her phone?", "q_rev": "In the video, did lady X pick her phone before I play the cards?"}
+{"qid": 312, "q_fwd": "In the video, did I pick the cards before I played them?", "q_rev": "In the video, did I play the cards before I picked them?"}
+{"qid": 317, "q_fwd": "In the video, did the card reshuffling happen before picking the cards?", "q_rev": "In the video, did picking the cards happen before the card reshuffling?"}
+{"qid": 318, "q_fwd": "In the video, was playing cards done after picking the cards?", "q_rev": "In the video, was picking the cards done after playing cards?"}
+{"qid": 330, "q_fwd": "In the video, did I play the poker game before reshuffling the cards?", "q_rev": "In the video, did I reshuffle the cards before playing the poker game?"}
+{"qid": 332, "q_fwd": "In the video, was the poker card played after I picked the card?", "q_rev": "In the video, was the card picked after I played the poker card?"}
+{"qid": 343, "q_fwd": "In the video, did the card shuffling happen before playing the game?", "q_rev": "In the video, did playing the game happen before the card shuffling?"}
+{"qid": 344, "q_fwd": "In the video, did the playing of poker cards occur before reshuffling the cards?", "q_rev": "In the video, did reshuffling the cards occur before the playing of poker cards?"}
+{"qid": 345, "q_fwd": "In the video, did picking the cards happen after playing the card game?", "q_rev": "In the video, did playing the card game happen after picking the cards?"}
+{"qid": 348, "q_fwd": "In the video, was the poker card played before I reshuffled the cards?", "q_rev": "In the video, were the cards reshuffled before I played the poker card?"}
+{"qid": 349, "q_fwd": "In the video, was the poker card reshuffled after the card separation was done?", "q_rev": "In the video, was the card separation done after the poker card was reshuffled?"}
+{"qid": 361, "q_fwd": "In the video, did I play the card game before reshuffling the cards?", "q_rev": "In the video, did I reshuffle the cards before playing the card game?"}
+{"qid": 362, "q_fwd": "In the video, did I pick the cards before separating the cards?", "q_rev": "In the video, did I separate the cards before picking the cards?"}
+{"qid": 363, "q_fwd": "In the video, did I separate cards before reshuffling?", "q_rev": "In the video, did I reshuffle before separating cards?"}
+{"qid": 364, "q_fwd": "In the video, did I reshuffle the cards before playing poker?", "q_rev": "In the video, did I play poker before reshuffling the cards?"}
+{"qid": 365, "q_fwd": "In the video, did I pick cards before playing the card game?", "q_rev": "In the video, did I play the card game before picking cards?"}
+{"qid": 375, "q_fwd": "In the video, did the card shuffling happen before playing cards?", "q_rev": "In the video, did playing cards happen before the card shuffling?"}
+{"qid": 376, "q_fwd": "In the video, was the room entered before I reshuffled the cards?", "q_rev": "In the video, was the cards reshuffled before I entered the room?"}
+{"qid": 377, "q_fwd": "In the video, did card shuffling occur before the cards got picked?", "q_rev": "In the video, did the cards get picked before card shuffling occurred?"}
+{"qid": 382, "q_fwd": "In the video, did I start the poker game before reshuffling the cards?", "q_rev": "In the video, did I reshuffle the cards before starting the poker game?"}
+{"qid": 383, "q_fwd": "In the video, was the poker game initiated before I spread out the cards on the floor?", "q_rev": "In the video, were the cards spread out on the floor before I initiated the poker game?"}
+{"qid": 390, "q_fwd": "In the video, did I play poker after picking cards?", "q_rev": "In the video, did I pick cards after playing poker?"}
+{"qid": 391, "q_fwd": "In the video, did I pick cards before reshuffling?", "q_rev": "In the video, did I reshuffle before picking cards?"}
+{"qid": 392, "q_fwd": "In the video, did I play a poker card after reshuffling the cards?", "q_rev": "In the video, did I reshuffle the cards after playing a poker card?"}
+{"qid": 394, "q_fwd": "In the video, did I pick up a card before reshuffling the deck?", "q_rev": "In the video, did I reshuffle the deck before picking up a card?"}
+{"qid": 395, "q_fwd": "In the video, did playing cards occur before picking any card from the deck?", "q_rev": "In the video, did picking any card from the deck occur before playing cards?"}
+{"qid": 404, "q_fwd": "In the video, did the card reshuffling occur before playing poker?", "q_rev": "In the video, did playing poker occur before the card reshuffling?"}
+{"qid": 405, "q_fwd": "In the video, did I wear blue sleeves before the lady read a card?", "q_rev": "In the video, did the lady read a card before I wear blue sleeves?"}
+{"qid": 406, "q_fwd": "In the video, did I spread poker cards on the carpet before organizing poker cards into rows?", "q_rev": "In the video, did I organize poker cards into rows before spreading poker cards on the carpet?"}
+{"qid": 407, "q_fwd": "In the video, did I pick the cards before reshuffling the cards?", "q_rev": "In the video, did I reshuffle the cards before picking the cards?"}
+{"qid": 408, "q_fwd": "In the video, was playing poker done after reshuffling cards?", "q_rev": "In the video, was playing poker done before reshuffling cards?"}
+{"qid": 409, "q_fwd": "In the video, did I reshuffle before arranging cards on the floor?", "q_rev": "In the video, did I arrange cards on the floor before reshuffling?"}
+{"qid": 419, "q_fwd": "In the video, did I reshuffle the cards before playing the poker cards?", "q_rev": "In the video, did I play the poker cards before reshuffling the cards?"}
+{"qid": 420, "q_fwd": "In the video, did I lay out the cards on the floor after sitting down?", "q_rev": "In the video, did I sit down after laying out the cards on the floor?"}
+{"qid": 421, "q_fwd": "In the video, did the game of cards start after the cards got laid out?", "q_rev": "In the video, did the cards get laid out after the game of cards started?"}
+{"qid": 422, "q_fwd": "In the video, did I play cards before reshuffling the cards?", "q_rev": "In the video, did I reshuffle the cards before playing cards?"}
+{"qid": 423, "q_fwd": "In the video, was the rug visible before I dealt the cards?", "q_rev": "In the video, did I deal the cards before the rug was visible?"}
+{"qid": 424, "q_fwd": "In the video, did I spread cards on the floor before sitting down?", "q_rev": "In the video, did I sit down before spreading cards on the floor?"}
+{"qid": 425, "q_fwd": "In the video, did I have cards in my hand before reshuffling?", "q_rev": "In the video, did I reshuffle before having cards in my hand?"}
+{"qid": 426, "q_fwd": "In the video, was I seated before the cards were displayed face-up?", "q_rev": "In the video, were the cards displayed face-up before I was seated?"}
+{"qid": 440, "q_fwd": "In the video, did I pick up a card before shuffling the deck?", "q_rev": "In the video, did I shuffle the deck before picking up a card?"}
+{"qid": 441, "q_fwd": "In the video, was the woman seen holding cards before I laid my cards on the floor?", "q_rev": "In the video, did I lay my cards on the floor before the woman was seen holding cards?"}
+{"qid": 442, "q_fwd": "In the video, did I deal cards to the woman before sitting down?", "q_rev": "In the video, did I sit down before dealing cards to the woman?"}
+{"qid": 443, "q_fwd": "In the video, did the woman adjust her glasses before smiling at me?", "q_rev": "In the video, did the woman smile at me before adjusting her glasses?"}
+{"qid": 444, "q_fwd": "In the video, was the woman's sock visible before she crossed her legs?", "q_rev": "In the video, did the woman cross her legs before her sock was visible?"}
+{"qid": 448, "q_fwd": "In the video, did I start the poker game before reshuffling the cards?", "q_rev": "In the video, did I reshuffle the cards before starting the poker game?"}
+{"qid": 449, "q_fwd": "In the video, did the lady pick up her cards before the cards were laid out on the floor?", "q_rev": "In the video, were the cards laid out on the floor before the lady picked up her cards?"}
+{"qid": 450, "q_fwd": "In the video, did the cards get scattered on the table before getting picked up?", "q_rev": "In the video, did the cards get picked up before getting scattered on the table?"}
+{"qid": 451, "q_fwd": "In the video, did the lady have cards in hand before the cards got shuffled?", "q_rev": "In the video, did the cards get shuffled before the lady had cards in hand?"}
+{"qid": 464, "q_fwd": "In the video, did the shoe appear before the card deck on the carpet?", "q_rev": "In the video, did the card deck appear on the carpet before the shoe?"}
+{"qid": 465, "q_fwd": "In the video, did I hold cards before the bottle was seen?", "q_rev": "In the video, was the bottle seen before I held cards?"}
+{"qid": 466, "q_fwd": "In the video, did the playing of cards happen before the plant was visible?", "q_rev": "In the video, was the plant visible before the playing of cards?"}
+{"qid": 469, "q_fwd": "In the video, was the rug straightened before I sat down to play?", "q_rev": "In the video, did I sit down to play before the rug was straightened?"}
+{"qid": 470, "q_fwd": "In the video, did I touch my foot before picking more cards from the pile?", "q_rev": "In the video, did I pick more cards from the pile before touching my foot?"}
+{"qid": 471, "q_fwd": "In the video, were the cards spread out on the rug before the game started?", "q_rev": "In the video, did the game start before the cards were spread out on the rug?"}
+{"qid": 472, "q_fwd": "In the video, did I pick a card from my hand before the woman looked at her cards?", "q_rev": "In the video, did the woman look at her cards before I picked a card from my hand?"}
+{"qid": 488, "q_fwd": "In the video, was the rug visible before I started playing cards?", "q_rev": "In the video, did I start playing cards before the rug was visible?"}
+{"qid": 489, "q_fwd": "In the video, did the plant appear in the frame before the game began?", "q_rev": "In the video, did the game begin before the plant appeared in the frame?"}
+{"qid": 491, "q_fwd": "In the video, did the arrangement of cards on the floor change before a new card was drawn?", "q_rev": "In the video, was a new card drawn before the arrangement of cards on the floor changed?"}
+{"qid": 492, "q_fwd": "In the video, was the heart card shown before a player picked more cards?", "q_rev": "In the video, did a player pick more cards before the heart card was shown?"}
+{"qid": 493, "q_fwd": "In the video, did the woman put down a card before all cards got laid out?", "q_rev": "In the video, did all cards get laid out before the woman put down a card?"}
+{"qid": 513, "q_fwd": "In the video, did I flip the book page before writing on the book?", "q_rev": "In the video, did I write on the book before flipping the book page?"}
+{"qid": 514, "q_fwd": "In the video, did I write with a pen after sitting at the table?", "q_rev": "In the video, did I sit at the table after writing with a pen?"}
+{"qid": 515, "q_fwd": "In the video, did I write before closing the notebook?", "q_rev": "In the video, did I close the notebook before writing?"}
+{"qid": 516, "q_fwd": "In the video, did I start writing before opening the book?", "q_rev": "In the video, did I open the book before starting writing?"}
+{"qid": 529, "q_fwd": "In the video, did the interaction with woman A happen before writing in the notebook?", "q_rev": "In the video, did writing in the notebook happen before the interaction with woman A?"}
+{"qid": 530, "q_fwd": "In the video, did I open the book before picking up the pen?", "q_rev": "In the video, did I pick up the pen before opening the book?"}
+{"qid": 537, "q_fwd": "In the video, did I pick up the pen before writing on the book?", "q_rev": "In the video, did I write on the book before picking up the pen?"}
+{"qid": 538, "q_fwd": "In the video, did I write in the book after entering the apartment?", "q_rev": "In the video, did I enter the apartment after writing in the book?"}
+{"qid": 539, "q_fwd": "In the video, was the person at the table before writing in the notebook?", "q_rev": "In the video, did the person write in the notebook before being at the table?"}
+{"qid": 540, "q_fwd": "In the video, did the person use a pen after sitting at the table?", "q_rev": "In the video, did the person sit at the table after using a pen?"}
+{"qid": 541, "q_fwd": "In the video, was the person in the apartment before using the pen?", "q_rev": "In the video, did the person use the pen before being in the apartment?"}
+{"qid": 550, "q_fwd": "In the video, did I open the book before writing with a pen?", "q_rev": "In the video, did I write with a pen before opening the book?"}
+{"qid": 551, "q_fwd": "In the video, did I pick up the pen after turning the page?", "q_rev": "In the video, did I turn the page after picking up the pen?"}
+{"qid": 553, "q_fwd": "In the video, was writing in the book shown after I was indoors?", "q_rev": "In the video, was writing in the book shown before I was indoors?"}
+{"qid": 559, "q_fwd": "In the video, did the person sit down after opening the book?", "q_rev": "In the video, did the person open the book after sitting down?"}
+{"qid": 560, "q_fwd": "In the video, was the book closed before the person started writing?", "q_rev": "In the video, did the person start writing before the book was closed?"}
+{"qid": 562, "q_fwd": "In the video, did I place the pen in the book before writing?", "q_rev": "In the video, did I write before placing the pen in the book?"}
+{"qid": 563, "q_fwd": "In the video, did the book close before the pen got picked up?", "q_rev": "In the video, did the pen get picked up before the book closed?"}
+{"qid": 564, "q_fwd": "In the video, did I start to write before removing the cap of the pen?", "q_rev": "In the video, did I remove the cap of the pen before starting to write?"}
+{"qid": 565, "q_fwd": "In the video, did the hand turn the page before picking up the pen?", "q_rev": "In the video, did the hand pick up the pen before turning the page?"}
+{"qid": 566, "q_fwd": "In the video, did the pen become visible before writing began?", "q_rev": "In the video, did writing begin before the pen became visible?"}
+{"qid": 576, "q_fwd": "In the video, did I write in the book before holding the pen?", "q_rev": "In the video, did I hold the pen before writing in the book?"}
+{"qid": 577, "q_fwd": "In the video, was the pen in my right hand before I started writing in the book?", "q_rev": "In the video, did I start writing in the book before the pen was in my right hand?"}
+{"qid": 578, "q_fwd": "In the sequence, do I open the book before writing on the book?", "q_rev": "In the sequence, do I write on the book before opening the book?"}
+{"qid": 579, "q_fwd": "In the video, did I wear a green shirt before writing in the book?", "q_rev": "In the video, did I write in the book before wearing a green shirt?"}
+{"qid": 581, "q_fwd": "In the video, did I open the book before I held the pen in the right hand?", "q_rev": "In the video, did I hold the pen in the right hand before I opened the book?"}
+{"qid": 582, "q_fwd": "In the video, was the hand placed on the book after the pen was picked up?", "q_rev": "In the video, was the pen picked up after the hand was placed on the book?"}
+{"qid": 597, "q_fwd": "In the video, did the writing happen outside the apartment?", "q_rev": "In the video, did the writing happen in the apartment?"}
+{"qid": 598, "q_fwd": "In the video, did the use of right hand occur before writing in the book?", "q_rev": "In the video, did writing in the book occur before the use of right hand?"}
+{"qid": 599, "q_fwd": "In the video, was a pen used after the book was opened?", "q_rev": "In the video, was the book opened after a pen was used?"}
+{"qid": 600, "q_fwd": "In the video, was any writing in the book done without a pen?", "q_rev": "In the video, was all writing in the book done with a pen?"}
+{"qid": 601, "q_fwd": "In the video, did the book close before writing commenced?", "q_rev": "In the video, did writing commence before the book closed?"}
+{"qid": 603, "q_fwd": "In the video, did I write in the book before changing the page?", "q_rev": "In the video, did I change the page before writing in the book?"}
+{"qid": 604, "q_fwd": "In the video, did the page turn happen before writing with the pen?", "q_rev": "In the video, did writing with the pen happen before the page turn?"}
+{"qid": 614, "q_fwd": "In the video, was the book closed before I began writing?", "q_rev": "In the video, did I begin writing before the book was closed?"}
+{"qid": 615, "q_fwd": "In the video, did I turn the page after writing with the pen?", "q_rev": "In the video, did I write with the pen after turning the page?"}
+{"qid": 616, "q_fwd": "In the video, did I pick up the pen before I opened the book?", "q_rev": "In the video, did I open the book before I picked up the pen?"}
+{"qid": 617, "q_fwd": "In the video, did the writing occur before sitting down in the chair?", "q_rev": "In the video, did sitting down in the chair occur before the writing?"}
+{"qid": 620, "q_fwd": "In the video, was the book closed after I wrote?", "q_rev": "In the video, did I write after the book was closed?"}
+{"qid": 621, "q_fwd": "In the video, is there writing on the book's cover before the person writes inside the book?", "q_rev": "In the video, does the person write inside the book before there is writing on the book's cover?"}
+{"qid": 631, "q_fwd": "In the video, did turning the page happen before writing began?", "q_rev": "In the video, did writing begin before turning the page?"}
+{"qid": 632, "q_fwd": "In the video, was the book opened after I held the pen in the hand?", "q_rev": "In the video, did I hold the pen in the hand after the book was opened?"}
+{"qid": 633, "q_fwd": "In the video, did I write in the book before closing the book?", "q_rev": "In the video, did I close the book before writing in the book?"}
+{"qid": 637, "q_fwd": "In the video, did I write in the book before turning the page?", "q_rev": "In the video, did I turn the page before writing in the book?"}
+{"qid": 638, "q_fwd": "In the video, did I open the book before I started writing?", "q_rev": "In the video, did I start writing before I opened the book?"}
+{"qid": 639, "q_fwd": "In the video, did I place my left hand on the page before writing with the pen?", "q_rev": "In the video, did I write with the pen before placing my left hand on the page?"}
+{"qid": 648, "q_fwd": "In the video, did I sit down before beginning to write?", "q_rev": "In the video, did I begin to write before sitting down?"}
+{"qid": 650, "q_fwd": "In the video, did I close the book before starting to write?", "q_rev": "In the video, did I start to write before closing the book?"}
+{"qid": 651, "q_fwd": "In the video, was I seated while writing in the book?", "q_rev": "In the video, was I standing while writing in the book?"}
+{"qid": 652, "q_fwd": "In the video, did I turn the page after finishing writing?", "q_rev": "In the video, did I finish writing after turning the page?"}
+{"qid": 653, "q_fwd": "In the video, did I put down the pen before closing the book?", "q_rev": "In the video, did I close the book before putting down the pen?"}
+{"qid": 654, "q_fwd": "In the video, did I write on the left page before the right one?", "q_rev": "In the video, did I write on the right page before the left one?"}
+{"qid": 663, "q_fwd": "In the video, did I use the pen after sitting at the desk?", "q_rev": "In the video, did I sit at the desk after using the pen?"}
+{"qid": 671, "q_fwd": "In the video, did I write in the notebook before conversing with a woman?", "q_rev": "In the video, did I converse with a woman before writing in the notebook?"}
+{"qid": 672, "q_fwd": "In the video, did the conversation with a woman happen before I was in an apartment?", "q_rev": "In the video, was I in an apartment before the conversation with a woman happened?"}
+{"qid": 673, "q_fwd": "In the video, did I use the pen before entering the apartment?", "q_rev": "In the video, did I enter the apartment before using the pen?"}
+{"qid": 694, "q_fwd": "In the video, did I stretch the ladder before scraping the wall?", "q_rev": "In the video, did I scrape the wall before stretching the ladder?"}
+{"qid": 704, "q_fwd": "In the video, did I smooth the surface before scraping the wall?", "q_rev": "In the video, did I scrape the wall before smoothing the surface?"}
+{"qid": 705, "q_fwd": "In the video, did I remove plaster before scraping?", "q_rev": "In the video, did I scrape before removing plaster?"}
+{"qid": 706, "q_fwd": "In the video, did the planer touch the surface after the wall was scrapped?", "q_rev": "In the video, was the wall scrapped after the planer touched the surface?"}
+{"qid": 707, "q_fwd": "In the video, did I stretch the ladder before scraping the wall?", "q_rev": "In the video, did I scrape the wall before stretching the ladder?"}
+{"qid": 708, "q_fwd": "In the video, did I smooth the surface after scraping the wall?", "q_rev": "In the video, did I scrape the wall after smoothing the surface?"}
+{"qid": 709, "q_fwd": "In the video, did something get removed from the wall before I stretched the ladder?", "q_rev": "In the video, did I stretch the ladder before something got removed from the wall?"}
+{"qid": 710, "q_fwd": "In the video, did I stretch the ladder after smoothing the surface?", "q_rev": "In the video, did I smooth the surface after stretching the ladder?"}
+{"qid": 723, "q_fwd": "In the video, was the surface scrapped before it was smoothened with a planer?", "q_rev": "In the video, was the surface smoothened with a planer before it was scrapped?"}
+{"qid": 724, "q_fwd": "In the sequence, is the planer used before the scraper?", "q_rev": "In the sequence, is the scraper used before the planer?"}
+{"qid": 726, "q_fwd": "In the video, did I remove something from the wall before scraping the wall?", "q_rev": "In the video, did I scrape the wall before removing something from the wall?"}
+{"qid": 727, "q_fwd": "In the video, did I smoothen the surface with a planer before scraping the surface with a scraper?", "q_rev": "In the video, did I scrape the surface with a scraper before smoothening the surface with a planer?"}
+{"qid": 728, "q_fwd": "In the video, did I smoothen the surface with a planer before removing something from the wall?", "q_rev": "In the video, did I remove something from the wall before smoothening the surface with a planer?"}
+{"qid": 729, "q_fwd": "In the video, did I scrape the wall with a scraper before using a planer?", "q_rev": "In the video, did I use a planer before scraping the wall with a scraper?"}
+{"qid": 737, "q_fwd": "In the video, did I smooth the surface with a planer before scraping the surface with a scraper?", "q_rev": "In the video, did I scrape the surface with a scraper before smoothing the surface with a planer?"}
+{"qid": 738, "q_fwd": "In the video, did I remove paint on the window frame after smoothing a surface?", "q_rev": "In the video, did I smooth a surface after removing paint on the window frame?"}
+{"qid": 739, "q_fwd": "In the video, did I use the paint scraper before using the planer on any surface?", "q_rev": "In the video, did I use the planer on any surface before using the paint scraper?"}
+{"qid": 740, "q_fwd": "In the video, did I smooth the surface after removing paint from the window frame?", "q_rev": "In the video, did I remove paint from the window frame after smoothing the surface?"}
+{"qid": 745, "q_fwd": "In the video, did I scrape the wall before smoothing the surface with a planer?", "q_rev": "In the video, did I smooth the surface with a planer before scraping the wall?"}
+{"qid": 746, "q_fwd": "In the video, did I smooth the surface with a planer before removing paint from the window frame?", "q_rev": "In the video, did I remove paint from the window frame before smoothing the surface with a planer?"}
+{"qid": 755, "q_fwd": "In the video, was the window opened before the paint was scraped?", "q_rev": "In the video, was the paint scraped before the window was opened?"}
+{"qid": 756, "q_fwd": "In the video, did the hand touch the window frame before using the scraper?", "q_rev": "In the video, did the hand use the scraper before touching the window frame?"}
+{"qid": 757, "q_fwd": "In the video, did the paint on the window frame get removed before the hand became visible?", "q_rev": "In the video, did the hand become visible before the paint on the window frame got removed?"}
+{"qid": 758, "q_fwd": "In the video, did the window frame appear before the scraper was in motion?", "q_rev": "In the video, was the scraper in motion before the window frame appeared?"}
+{"qid": 759, "q_fwd": "In the video, did I remove the paint from the window frame before using the planer?", "q_rev": "In the video, did I use the planer before removing the paint from the window frame?"}
+{"qid": 760, "q_fwd": "In the video, did I smooth the surface with a planer before scraping?", "q_rev": "In the video, did I scrape before smoothing the surface with a planer?"}
+{"qid": 761, "q_fwd": "In the video, did I complete scraping the surface before removing paint on the window frame?", "q_rev": "In the video, did I remove paint on the window frame before completing scraping the surface?"}
+{"qid": 777, "q_fwd": "In the video, was the window frame scraped before it was planed?", "q_rev": "In the video, was the window frame planed before it was scraped?"}
+{"qid": 778, "q_fwd": "In the video, was the surface scraped after the surface was smoothened?", "q_rev": "In the video, was the surface smoothened after the surface was scraped?"}
+{"qid": 781, "q_fwd": "In the video, was the planing of the surface done before the paint on the window frame was scraped?", "q_rev": "In the video, was the scraping of paint on the window frame done before the surface was planed?"}
+{"qid": 782, "q_fwd": "In the video, was the window frame scraped before the surface was planed?", "q_rev": "In the video, was the surface planed before the window frame was scraped?"}
+{"qid": 783, "q_fwd": "In the video, was the window frame scraped before any tool was used?", "q_rev": "In the video, was any tool used before the window frame was scraped?"}
+{"qid": 791, "q_fwd": "In the video, did I smoothen the surface with a planer before scraping it with a scraper?", "q_rev": "In the video, did I scrape the surface with a scraper before smoothening it with a planer?"}
+{"qid": 793, "q_fwd": "In the video, did I scrape the window frame after smoothing the surface?", "q_rev": "In the video, did I smooth the surface after scraping the window frame?"}
+{"qid": 800, "q_fwd": "In the video, did I scrap the surface before walking outside the house?", "q_rev": "In the video, did I walk outside the house before scrapping the surface?"}
+{"qid": 801, "q_fwd": "In the video, did I use the scraper on the lower part of the wall before the upper part?", "q_rev": "In the video, did I use the scraper on the upper part of the wall before the lower part?"}
+{"qid": 802, "q_fwd": "In the video, was the paint removal near the window sill done after removing paint near the flower pot?", "q_rev": "In the video, was the paint removal near the flower pot done after removing paint near the window sill?"}
+{"qid": 804, "q_fwd": "In the video, did I use the planer before the scraper?", "q_rev": "In the video, did I use the scraper before the planer?"}
+{"qid": 805, "q_fwd": "In the video, did I scrape the surface before smoothing the surface?", "q_rev": "In the video, did I smooth the surface before scraping the surface?"}
+{"qid": 806, "q_fwd": "In the video, did the planing occur after the scraping?", "q_rev": "In the video, did the scraping occur after the planing?"}
+{"qid": 818, "q_fwd": "In the video, did I scrape before smoothing with a planer?", "q_rev": "In the video, did I smooth with a planer before scraping?"}
+{"qid": 819, "q_fwd": "In the video, was the surface scraped after the house exterior was shown?", "q_rev": "In the video, was the house exterior shown after the surface was scraped?"}
+{"qid": 821, "q_fwd": "In the sequence, is the scraper used before the planer?", "q_rev": "In the sequence, is the planer used before the scraper?"}
+{"qid": 822, "q_fwd": "In the video, did the scraping happen outdoors?", "q_rev": "In the video, did the scraping happen indoors?"}
+{"qid": 823, "q_fwd": "In the video, did I scrape the surface after smoothening it?", "q_rev": "In the video, did I smoothen the surface after scraping it?"}
+{"qid": 824, "q_fwd": "In the video, did I scrape before standing up?", "q_rev": "In the video, did I stand up before scraping?"}
+{"qid": 836, "q_fwd": "In the video, did I smoothen the surface with a planer before scraping it with a scraper?", "q_rev": "In the video, did I scrape the surface with a scraper before smoothening it with a planer?"}
+{"qid": 837, "q_fwd": "In the video, did I climb the ladder before rubbing waste with my hand?", "q_rev": "In the video, did I rub waste with my hand before climbing the ladder?"}
+{"qid": 838, "q_fwd": "In the video, did the removal of unwanted cover happen before climbing the ladder?", "q_rev": "In the video, did climbing the ladder happen before the removal of unwanted cover?"}
+{"qid": 839, "q_fwd": "In the video, did I scrape the surface before smoothening the surface with a planer?", "q_rev": "In the video, did I smoothen the surface with a planer before scraping the surface?"}
+{"qid": 840, "q_fwd": "In the video, did I draw a planer after climbing the ladder?", "q_rev": "In the video, did I climb the ladder after drawing a planer?"}
+{"qid": 843, "q_fwd": "In the video, did I scrape the surface before using a planer?", "q_rev": "In the video, did I use a planer before scraping the surface?"}
+{"qid": 844, "q_fwd": "In the video, did the planer use happen after the ladder climbing?", "q_rev": "In the video, did the ladder climbing happen after the planer use?"}
+{"qid": 845, "q_fwd": "In the video, was the surface scraped after using the planer?", "q_rev": "In the video, was the surface scraped before using the planer?"}
+{"qid": 846, "q_fwd": "In the video, was the waste rubbed off before I climbed the ladder?", "q_rev": "In the video, did I climb the ladder before the waste was rubbed off?"}
+{"qid": 858, "q_fwd": "In the video, did I rub waste with my hand before climbing the ladder?", "q_rev": "In the video, did I climb the ladder before rubbing waste with my hand?"}
+{"qid": 859, "q_fwd": "In the video, was the unwanted cover removed after I stared at the wood surface?", "q_rev": "In the video, did I stare at the wood surface after the unwanted cover was removed?"}
+{"qid": 860, "q_fwd": "In the video, did I hold the scraper before removing the unwanted cover?", "q_rev": "In the video, did I remove the unwanted cover before holding the scraper?"}
+{"qid": 861, "q_fwd": "In the video, was I outside when I stared at the wood surface?", "q_rev": "In the video, was I inside when I stared at the wood surface?"}
+{"qid": 863, "q_fwd": "In the video, did I smooth the surface with a planer before scraping it with a scraper?", "q_rev": "In the video, did I scrape the surface with a scraper before smoothing it with a planer?"}
+{"qid": 864, "q_fwd": "In the video, did I rub waste with my hand before climbing the ladder?", "q_rev": "In the video, did I climb the ladder before rubbing waste with my hand?"}
+{"qid": 865, "q_fwd": "In the video, did I climb the ladder before removing the unwanted cover from the surface?", "q_rev": "In the video, did I remove the unwanted cover from the surface before climbing the ladder?"}
+{"qid": 879, "q_fwd": "In the video, did I stare at the wood surface before removing the unwanted cover?", "q_rev": "In the video, did I remove the unwanted cover before staring at the wood surface?"}
+{"qid": 880, "q_fwd": "In the video, did I rub the wood surface after removing the unwanted cover?", "q_rev": "In the video, did I remove the unwanted cover after rubbing the wood surface?"}
+{"qid": 881, "q_fwd": "In the video, did I hold the scraper before rubbing the surface?", "q_rev": "In the video, did I rub the surface before holding the scraper?"}
+{"qid": 884, "q_fwd": "In the video, did I rub the surface before staring at the wood surface?", "q_rev": "In the video, did I stare at the wood surface before rubbing the surface?"}
+{"qid": 885, "q_fwd": "In the video, was the ladder climbed before I removed the unwanted cover?", "q_rev": "In the video, was the unwanted cover removed before I climbed the ladder?"}
+{"qid": 886, "q_fwd": "In the video, was the unwanted cover removed after rubbing waste with hand?", "q_rev": "In the video, was the unwanted cover removed before rubbing waste with hand?"}
+{"qid": 887, "q_fwd": "In the video, did I stare at the wood surface before holding the scraper?", "q_rev": "In the video, did I hold the scraper before staring at the wood surface?"}
+{"qid": 899, "q_fwd": "In the video, did the rubbing of the surface happen before walking outside?", "q_rev": "In the video, did walking outside happen before the rubbing of the surface?"}
+{"qid": 900, "q_fwd": "In the video, did I hold the scraper after removing unwanted cover from the surface?", "q_rev": "In the video, did I remove unwanted cover from the surface after holding the scraper?"}
+{"qid": 901, "q_fwd": "In the video, was the unwanted cover removed before the surface got rubbed?", "q_rev": "In the video, was the surface rubbed before the unwanted cover got removed?"}
+{"qid": 902, "q_fwd": "In the video, did I walk outside before holding the scraper?", "q_rev": "In the video, did I hold the scraper before walking outside?"}
+{"qid": 907, "q_fwd": "In the video, did I stare at the wood surface before removing the unwanted cover?", "q_rev": "In the video, did I remove the unwanted cover before staring at the wood surface?"}
+{"qid": 908, "q_fwd": "In the video, did I rub the surface after removing the unwanted cover?", "q_rev": "In the video, did I remove the unwanted cover after rubbing the surface?"}
+{"qid": 909, "q_fwd": "In the video, did I remove the unwanted cover before walking outside?", "q_rev": "In the video, did I walk outside before removing the unwanted cover?"}
+{"qid": 931, "q_fwd": "In the video, did I mix flour with water before cutting onions?", "q_rev": "In the video, did I cut onions before mixing flour with water?"}
+{"qid": 932, "q_fwd": "In the video, did I cook the food before opening the door?", "q_rev": "In the video, did I open the door before cooking the food?"}
+{"qid": 933, "q_fwd": "In the video, did I pour oil in the pan after cutting onions?", "q_rev": "In the video, did I cut onions after pouring oil in the pan?"}
+{"qid": 934, "q_fwd": "In the video, did I pour oil into the pan before cooking the food?", "q_rev": "In the video, did I cook the food before pouring oil into the pan?"}
+{"qid": 942, "q_fwd": "In the video, did I roll the dough before cleaning the counter?", "q_rev": "In the video, did I clean the counter before rolling the dough?"}
+{"qid": 943, "q_fwd": "In the video, was the food cooked after I cleaned the counter?", "q_rev": "In the video, did I clean the counter after the food was cooked?"}
+{"qid": 947, "q_fwd": "In the video, did I mix flour with water before cutting the onions?", "q_rev": "In the video, did I cut the onions before mixing flour with water?"}
+{"qid": 963, "q_fwd": "In the video, did I roll the dough with hands before I dipped it in flour?", "q_rev": "In the video, did I dip the dough in flour before I rolled it with hands?"}
+{"qid": 964, "q_fwd": "In the video, did I cook the food before I cleaned the counter?", "q_rev": "In the video, did I clean the counter before I cooked the food?"}
+{"qid": 965, "q_fwd": "In the video, did I roll the dough with a rolling pin after hand rolling it?", "q_rev": "In the video, did I hand roll the dough after rolling it with a rolling pin?"}
+{"qid": 966, "q_fwd": "In the video, did I clean the counter before rolling the dough with hands?", "q_rev": "In the video, did I roll the dough with hands before cleaning the counter?"}
+{"qid": 967, "q_fwd": "In the video, was the rolling pin used before I dipped the dough in flour?", "q_rev": "In the video, was the dough dipped in flour before I used the rolling pin?"}
+{"qid": 971, "q_fwd": "In the video, was the counter cleaned after cooking food?", "q_rev": "In the video, was the counter cleaned before cooking food?"}
+{"qid": 972, "q_fwd": "In the video, did I roll the dough before dipping the dough in flour?", "q_rev": "In the video, did I dip the dough in flour before rolling the dough?"}
+{"qid": 973, "q_fwd": "In the video, did I roll dough with hands before rolling it with a rolling pin?", "q_rev": "In the video, did I roll dough with a rolling pin before rolling it with hands?"}
+{"qid": 985, "q_fwd": "In the video, was the dough cut before it was rolled with hands?", "q_rev": "In the video, was the dough rolled with hands before it was cut?"}
+{"qid": 986, "q_fwd": "In the video, did I dip the dough in flour after using the rolling pin?", "q_rev": "In the video, did I use the rolling pin after dipping the dough in flour?"}
+{"qid": 987, "q_fwd": "In the video, did I roll the dough with hands before cutting the dough?", "q_rev": "In the video, did I cut the dough before rolling the dough with hands?"}
+{"qid": 988, "q_fwd": "In the video, did I roll the dough with a roller after dipping it in flour?", "q_rev": "In the video, did I dip the dough in flour after rolling it with a roller?"}
+{"qid": 992, "q_fwd": "In the video, did I clean the counter before rolling the dough?", "q_rev": "In the video, did I roll the dough before cleaning the counter?"}
+{"qid": 993, "q_fwd": "In the video, was the dough cut before being rolled?", "q_rev": "In the video, was the dough rolled before being cut?"}
+{"qid": 994, "q_fwd": "In the video, did I dip the dough in flour before using the rolling pin?", "q_rev": "In the video, did I use the rolling pin before dipping the dough in flour?"}
+{"qid": 995, "q_fwd": "In the video, did I cook food after rolling the dough with my hands?", "q_rev": "In the video, did I roll the dough with my hands after cooking food?"}
+{"qid": 996, "q_fwd": "In the video, was the counter cleaned after the dough was cut?", "q_rev": "In the video, was the dough cut after the counter was cleaned?"}
+{"qid": 1012, "q_fwd": "In the video, was the flat bread prepared before the roti was roasted?", "q_rev": "In the video, was the roti roasted before the flat bread was prepared?"}
+{"qid": 1013, "q_fwd": "In the video, did I put the roasted roti in the pot before cutting the cucumber?", "q_rev": "In the video, did I cut the cucumber before putting the roasted roti in the pot?"}
+{"qid": 1014, "q_fwd": "In the video, did I roast the roti after preparing the flat bread?", "q_rev": "In the video, did I prepare the flat bread after roasting the roti?"}
+{"qid": 1017, "q_fwd": "In the video, was the pot closed after I put the roti inside?", "q_rev": "In the video, did I put the roti inside after the pot was closed?"}
+{"qid": 1018, "q_fwd": "In the video, did I use a spatula to roast the roti before placing the roti in the pot?", "q_rev": "In the video, did I place the roti in the pot before using a spatula to roast the roti?"}
+{"qid": 1032, "q_fwd": "In the video, did I make the food for a man and some girls before serving food under the tent?", "q_rev": "In the video, did I serve food under the tent before making the food for a man and some girls?"}
+{"qid": 1041, "q_fwd": "In the video, did the interaction with woman B happen before serving to woman C?", "q_rev": "In the video, did serving to woman C happen before the interaction with woman B?"}
+{"qid": 1042, "q_fwd": "In the video, did I serve food to a group of people before the roadside food stall scene happened?", "q_rev": "In the video, did the roadside food stall scene happen before I served food to a group of people?"}
+{"qid": 1043, "q_fwd": "In the video, did I serve food under the tent before talking to man A at the stand?", "q_rev": "In the video, did I talk to man A at the stand before serving food under the tent?"}
+{"qid": 1044, "q_fwd": "In the video, did I serve pani puri before making food for the man and girls?", "q_rev": "In the video, did I make food for the man and girls before serving pani puri?"}
+{"qid": 1049, "q_fwd": "In the video, was food served at the roadside stall before the food tent?", "q_rev": "In the video, was food served at the food tent before the roadside stall?"}
+{"qid": 1057, "q_fwd": "In the video, did the discussion with man X and man Y happen before serving woman Z?", "q_rev": "In the video, did serving woman Z happen before the discussion with man X and man Y?"}
+{"qid": 1059, "q_fwd": "In the video, was food made for woman A after the interaction with woman B?", "q_rev": "In the video, was the interaction with woman B after food was made for woman A?"}
+{"qid": 1060, "q_fwd": "In the video, did the phone conversation occur before discussing with man Y?", "q_rev": "In the video, did discussing with man Y occur before the phone conversation?"}
+{"qid": 1068, "q_fwd": "In the video, did I have a phone conversation before making food for woman A?", "q_rev": "In the video, did I make food for woman A before having a phone conversation?"}
+{"qid": 1069, "q_fwd": "In the video, did man Z get served before the phone conversation started?", "q_rev": "In the video, did the phone conversation start before man Z get served?"}
+{"qid": 1070, "q_fwd": "In the video, was the interaction with man X and Y before the food preparation for woman A and man B?", "q_rev": "In the video, was the food preparation for woman A and man B before the interaction with man X and Y?"}
+{"qid": 1071, "q_fwd": "In the video, did I talk to man Z before making food for woman A and man B?", "q_rev": "In the video, did I make food for woman A and man B before talking to man Z?"}
+{"qid": 1072, "q_fwd": "In the video, did I prepare the food for woman Z before interacting with man Z?", "q_rev": "In the video, did I interact with man Z before preparing the food for woman Z?"}
+{"qid": 1083, "q_fwd": "In the video, did I prepare the pani puris before I served them to man X and Y?", "q_rev": "In the video, did I serve the pani puris to man X and Y before I prepared them?"}
+{"qid": 1084, "q_fwd": "In the video, did I talk on the phone prior to serving food under the food tent?", "q_rev": "In the video, did I serve food under the food tent prior to talking on the phone?"}
+{"qid": 1095, "q_fwd": "In the video, did the serving of potato balls occur before serving gruel?", "q_rev": "In the video, did serving gruel occur before the serving of potato balls?"}
+{"qid": 1096, "q_fwd": "In the video, was I having a conversation with man E before serving food to the woman Z?", "q_rev": "In the video, was I serving food to the woman Z before having a conversation with man E?"}
+{"qid": 1100, "q_fwd": "In the video, were potato balls served before the serving of gruel in foam plates?", "q_rev": "In the video, was gruel served in foam plates before the serving of potato balls?"}
+{"qid": 1101, "q_fwd": "In the video, did the food tent scene happen before I interacted with the group of people?", "q_rev": "In the video, did I interact with the group of people before the food tent scene?"}
+{"qid": 1113, "q_fwd": "In the video, was the gruel served after I interacted with the group of people?", "q_rev": "In the video, did I interact with the group of people after the gruel was served?"}
+{"qid": 1114, "q_fwd": "In the video, was I at the kiosk before serving potato balls and gruel?", "q_rev": "In the video, did I serve potato balls and gruel before being at the kiosk?"}
+{"qid": 1115, "q_fwd": "In the video, did I sell food before I prepared food in the kiosk?", "q_rev": "In the video, did I prepare food in the kiosk before I sold food?"}
+{"qid": 1116, "q_fwd": "In the video, was the food sold to the group of people after I prepared it?", "q_rev": "In the video, was the food sold to the group of people before I prepared it?"}
+{"qid": 1118, "q_fwd": "In the video, did I serve gruel before serving potato balls?", "q_rev": "In the video, did I serve potato balls before serving gruel?"}
+{"qid": 1147, "q_fwd": "In the video, did I interact with some passersby before walking with the woman on the road?", "q_rev": "In the video, did I walk with the woman on the road before interacting with some passersby?"}
+{"qid": 1148, "q_fwd": "In the video, did I walk alone on the road before interacting with a woman?", "q_rev": "In the video, did I interact with a woman before walking alone on the road?"}
+{"qid": 1165, "q_fwd": "In the video, did I look at the scenes before walking on the field?", "q_rev": "In the video, did I walk on the field before looking at the scenes?"}
+{"qid": 1166, "q_fwd": "In the video, was I indoors before I went to the field?", "q_rev": "In the video, did I go to the field before I was indoors?"}
+{"qid": 1173, "q_fwd": "In the video, was I in the field after walking on the walkway?", "q_rev": "In the video, was I in the field before walking on the walkway?"}
+{"qid": 1174, "q_fwd": "In the video, did I go home before looking at the scenes?", "q_rev": "In the video, did I look at the scenes before going home?"}
+{"qid": 1177, "q_fwd": "In the video, did I walk on the field before looking at the scenes?", "q_rev": "In the video, did I look at the scenes before walking on the field?"}
+{"qid": 1178, "q_fwd": "In the video, did I walk on the walkway before going home?", "q_rev": "In the video, did I go home before walking on the walkway?"}
+{"qid": 1179, "q_fwd": "In the video, did I walk through the walkways before walking on the field?", "q_rev": "In the video, did I walk on the field before walking through the walkways?"}
+{"qid": 1180, "q_fwd": "In the video, did I walk along the water before walking under the trees?", "q_rev": "In the video, did I walk under the trees before walking along the water?"}
+{"qid": 1192, "q_fwd": "In the video, did I tour the park before walking on the walkways?", "q_rev": "In the video, did I walk on the walkways before touring the park?"}
+{"qid": 1194, "q_fwd": "In the video, did I walk through the park before going home?", "q_rev": "In the video, did I go home before walking through the park?"}
+{"qid": 1255, "q_fwd": "In the video, did I sit on the couch before reading the book on the tablet?", "q_rev": "In the video, did I read the book on the tablet before sitting on the couch?"}
+{"qid": 1256, "q_fwd": "In the video, did I move my legs on the couch before using the tablet?", "q_rev": "In the video, did I use the tablet before moving my legs on the couch?"}
+{"qid": 1257, "q_fwd": "In the video, was I in the house before I sat on the couch?", "q_rev": "In the video, did I sit on the couch before I was in the house?"}
+{"qid": 1258, "q_fwd": "In the video, did I use the tablet before moving my legs on the couch?", "q_rev": "In the video, did I move my legs on the couch before using the tablet?"}
+{"qid": 1259, "q_fwd": "In the video, did I hold the tablet before I sat on the couch?", "q_rev": "In the video, did I sit on the couch before I held the tablet?"}
+{"qid": 1271, "q_fwd": "In the video, did I move my legs on the couch before using the tablet?", "q_rev": "In the video, did I use the tablet before moving my legs on the couch?"}
+{"qid": 1272, "q_fwd": "In the video, did I raise my hands before sitting on the couch?", "q_rev": "In the video, did I sit on the couch before raising my hands?"}
+{"qid": 1273, "q_fwd": "In the video, was I sitting on the couch before I raised my hands?", "q_rev": "In the video, did I raise my hands before I was sitting on the couch?"}
+{"qid": 1274, "q_fwd": "In the video, did I use the tablet after sitting on the couch?", "q_rev": "In the video, did I sit on the couch after using the tablet?"}
+{"qid": 1277, "q_fwd": "In the video, did I use the tablet after sitting on the couch?", "q_rev": "In the video, did I sit on the couch after using the tablet?"}
+{"qid": 1278, "q_fwd": "In the video, did I pick up the tablet before I placed my legs on the couch?", "q_rev": "In the video, did I place my legs on the couch before I picked up the tablet?"}
+{"qid": 1279, "q_fwd": "In the video, did I sit on the couch after raising hands?", "q_rev": "In the video, did I raise hands after sitting on the couch?"}
+{"qid": 1289, "q_fwd": "In the video, did I use the tablet before sitting on the couch?", "q_rev": "In the video, did I sit on the couch before using the tablet?"}
+{"qid": 1290, "q_fwd": "In the video, did I raise my hands before holding the tablet?", "q_rev": "In the video, did I hold the tablet before raising my hands?"}
+{"qid": 1291, "q_fwd": "In the video, was I seated on the couch before I used the tablet?", "q_rev": "In the video, did I use the tablet before I was seated on the couch?"}
+{"qid": 1292, "q_fwd": "In the video, did I have the tablet in my hand before I used it?", "q_rev": "In the video, did I use the tablet before I had it in my hand?"}
+{"qid": 1295, "q_fwd": "In the video, did I move my legs on the couch before using the tablet?", "q_rev": "In the video, did I use the tablet before moving my legs on the couch?"}
+{"qid": 1296, "q_fwd": "In the video, did I hold the tablet before raising hands?", "q_rev": "In the video, did I raise hands before holding the tablet?"}
+{"qid": 1297, "q_fwd": "In the video, did I sit on the couch before moving legs on the couch?", "q_rev": "In the video, did I move legs on the couch before sitting on the couch?"}
+{"qid": 1310, "q_fwd": "In the video, did I sit on the couch before using the tablet?", "q_rev": "In the video, did I use the tablet before sitting on the couch?"}
+{"qid": 1311, "q_fwd": "In the video, did I hold the tablet before sitting on the couch?", "q_rev": "In the video, did I sit on the couch before holding the tablet?"}
+{"qid": 1312, "q_fwd": "In the video, did I sit down after picking up the tablet?", "q_rev": "In the video, did I pick up the tablet after sitting down?"}
+{"qid": 1315, "q_fwd": "In the video, did I sit on the couch before using the tablet?", "q_rev": "In the video, did I use the tablet before sitting on the couch?"}
+{"qid": 1316, "q_fwd": "In the video, did I raise hands before sitting on the couch?", "q_rev": "In the video, did I sit on the couch before raising hands?"}
+{"qid": 1317, "q_fwd": "In the video, was using the tablet done after sitting on the couch?", "q_rev": "In the video, was using the tablet done before sitting on the couch?"}
+{"qid": 1334, "q_fwd": "In the video, did I hold the magazine before walking around the house?", "q_rev": "In the video, did I walk around the house before holding the magazine?"}
+{"qid": 1335, "q_fwd": "In the video, did I look at the magazine before walking around with another person?", "q_rev": "In the video, did I walk around with another person before looking at the magazine?"}
+{"qid": 1336, "q_fwd": "In the video, was I holding the magazine after checking on items in the house?", "q_rev": "In the video, was I holding the magazine before checking on items in the house?"}
+{"qid": 1351, "q_fwd": "In the video, did I hold the magazine before turning book pages?", "q_rev": "In the video, did I turn book pages before holding the magazine?"}
+{"qid": 1352, "q_fwd": "In the video, was the book read after interacting with a woman?", "q_rev": "In the video, was the book read before interacting with a woman?"}
+{"qid": 1353, "q_fwd": "In the video, did I look around before holding the magazine?", "q_rev": "In the video, did I hold the magazine before looking around?"}
+{"qid": 1358, "q_fwd": "In the video, did I walk around the house before holding the magazine?", "q_rev": "In the video, did I hold the magazine before walking around the house?"}
+{"qid": 1359, "q_fwd": "In the video, did I hold the magazine before reading a book?", "q_rev": "In the video, did I read a book before holding the magazine?"}
+{"qid": 1360, "q_fwd": "In the video, did I read a book before walking around the house?", "q_rev": "In the video, did I walk around the house before reading a book?"}
+{"qid": 1372, "q_fwd": "In the video, did I read a book before talking to the woman?", "q_rev": "In the video, did I talk to the woman before reading a book?"}
+{"qid": 1373, "q_fwd": "In the video, did I look around before turning book pages?", "q_rev": "In the video, did I turn book pages before looking around?"}
+{"qid": 1377, "q_fwd": "In the video, did I look around before holding the magazine?", "q_rev": "In the video, did I hold the magazine before looking around?"}
+{"qid": 1386, "q_fwd": "In the video, did I talk to the woman before reading the magazine?", "q_rev": "In the video, did I read the magazine before talking to the woman?"}
+{"qid": 1387, "q_fwd": "In the video, did I read the magazine before making coffee?", "q_rev": "In the video, did I make coffee before reading the magazine?"}
+{"qid": 1388, "q_fwd": "In the video, did I operate the phone before talking to the woman?", "q_rev": "In the video, did I talk to the woman before operating the phone?"}
+{"qid": 1389, "q_fwd": "In the video, did I make coffee before sitting in the room?", "q_rev": "In the video, did I sit in the room before making coffee?"}
+{"qid": 1390, "q_fwd": "In the video, did I make coffee before reading a magazine?", "q_rev": "In the video, did I read a magazine before making coffee?"}
+{"qid": 1391, "q_fwd": "In the video, did I interact with the woman before reading the book?", "q_rev": "In the video, did I read the book before interacting with the woman?"}
+{"qid": 1392, "q_fwd": "In the video, did I read the magazine before interacting with the woman?", "q_rev": "In the video, did I interact with the woman before reading the magazine?"}
+{"qid": 1393, "q_fwd": "In the video, did I operate the phone before making coffee?", "q_rev": "In the video, did I make coffee before operating the phone?"}
+{"qid": 1408, "q_fwd": "In the video, did I interact with Lady A after I sat on the chair?", "q_rev": "In the video, did I sit on the chair after I interacted with Lady A?"}
+{"qid": 1423, "q_fwd": "In the video, did I arrange wooden bricks before playing a card game?", "q_rev": "In the video, did I play a card game before arranging wooden bricks?"}
+{"qid": 1424, "q_fwd": "In the video, did I sit on a chair before talking to a lady?", "q_rev": "In the video, did I talk to a lady before sitting on a chair?"}
+{"qid": 1433, "q_fwd": "In the video, did I sit on the chairs before playing Jenga?", "q_rev": "In the video, did I play Jenga before sitting on the chairs?"}
+{"qid": 1434, "q_fwd": "In the video, did I take Jenga blocks from the tower before adding to the top of the tower?", "q_rev": "In the video, did I add to the top of the tower before taking Jenga blocks from the tower?"}
+{"qid": 1435, "q_fwd": "In the video, did the Jenga game happen before relaxing on the chairs?", "q_rev": "In the video, did relaxing on the chairs happen before the Jenga game?"}
+{"qid": 1436, "q_fwd": "In the video, did I place blocks atop the Jenga tower before taking blocks from it?", "q_rev": "In the video, did I take blocks from the Jenga tower before placing blocks atop it?"}
+{"qid": 1439, "q_fwd": "In the video, did the game start before arranging wooden bricks on a block?", "q_rev": "In the video, did arranging wooden bricks on a block happen before the game start?"}
+{"qid": 1445, "q_fwd": "In the video, did I play the Jenga game before arranging wood pieces?", "q_rev": "In the video, did I arrange wood pieces before playing the Jenga game?"}
+{"qid": 1446, "q_fwd": "In the video, did I sit on chairs before interacting with each other?", "q_rev": "In the video, did I interact with each other before sitting on chairs?"}
+{"qid": 1447, "q_fwd": "In the video, was the wood arrangement completed before the Jenga tower was built?", "q_rev": "In the video, was the Jenga tower built before the wood arrangement was completed?"}
+{"qid": 1450, "q_fwd": "In the video, did the Jenga game occur before sitting on the chairs?", "q_rev": "In the video, did sitting on the chairs occur before the Jenga game?"}
+{"qid": 1451, "q_fwd": "In the video, was I taking Jenga blocks from the tower after sitting on the chairs?", "q_rev": "In the video, was I sitting on the chairs after taking Jenga blocks from the tower?"}
+{"qid": 1459, "q_fwd": "In the video, was I interacting with others after being at the office?", "q_rev": "In the video, was I at the office after interacting with others?"}
+{"qid": 1460, "q_fwd": "In the video, did the office scene occur before the house activities?", "q_rev": "In the video, did the house activities occur before the office scene?"}
+{"qid": 1462, "q_fwd": "In the video, did I play Jenga before arranging pieces of wood?", "q_rev": "In the video, did I arrange pieces of wood before playing Jenga?"}
+{"qid": 1463, "q_fwd": "In the video, did I use the phone before playing Jenga?", "q_rev": "In the video, did I play Jenga before using the phone?"}
+{"qid": 1464, "q_fwd": "In the video, was I at the office before I played with the Jenga blocks?", "q_rev": "In the video, did I play with the Jenga blocks before I was at the office?"}

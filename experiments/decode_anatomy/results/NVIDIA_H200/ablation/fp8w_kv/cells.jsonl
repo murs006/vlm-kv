@@ -1,0 +1,12 @@
+{"model": "Qwen3-VL-2B-FP8", "B": 1, "L": 1024, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-2B-FP8.1.nsys-rep"}
+{"model": "Qwen3-VL-2B-FP8", "B": 1, "L": 16384, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-2B-FP8.2.nsys-rep"}
+{"model": "Qwen3-VL-2B-FP8", "B": 16, "L": 1024, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-2B-FP8.3.nsys-rep"}
+{"model": "Qwen3-VL-2B-FP8", "B": 16, "L": 16384, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-2B-FP8.4.nsys-rep"}
+{"model": "Qwen3-VL-2B-FP8", "B": 64, "L": 1024, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-2B-FP8.5.nsys-rep"}
+{"model": "Qwen3-VL-2B-FP8", "B": 64, "L": 16384, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-2B-FP8.6.nsys-rep"}
+{"model": "Qwen3-VL-8B-FP8", "B": 1, "L": 1024, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-8B-FP8.1.nsys-rep"}
+{"model": "Qwen3-VL-8B-FP8", "B": 1, "L": 16384, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-8B-FP8.2.nsys-rep"}
+{"model": "Qwen3-VL-8B-FP8", "B": 16, "L": 1024, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-8B-FP8.3.nsys-rep"}
+{"model": "Qwen3-VL-8B-FP8", "B": 16, "L": 16384, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-8B-FP8.4.nsys-rep"}
+{"model": "Qwen3-VL-8B-FP8", "B": 64, "L": 1024, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-8B-FP8.5.nsys-rep"}
+{"model": "Qwen3-VL-8B-FP8", "B": 64, "L": 16384, "mixed": false, "kv_dtype": "fp8", "report": "nsys_Qwen3-VL-8B-FP8.6.nsys-rep"}

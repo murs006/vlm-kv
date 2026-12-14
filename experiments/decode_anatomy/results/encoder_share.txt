@@ -1,0 +1,9 @@
+W=8 s at 2 fps, batch 4, transformers SDPA, bf16
+Qwen3-VL-2B-Instruct  320x240  grid 16x20,    640 visual tokens/window | encoder    11.6 ms  LM prefill     6.6 ms per window | encoder share 64%
+Qwen3-VL-2B-Instruct  640x480  grid 30x40,   2400 visual tokens/window | encoder    29.6 ms  LM prefill    22.3 ms per window | encoder share 57%
+Qwen3-VL-2B-Instruct 1280x720  grid 44x80,   7040 visual tokens/window | encoder    94.2 ms  LM prefill    69.6 ms per window | encoder share 57%
+Qwen3-VL-2B-Instruct 1920x1080 grid 68x120,  16320 visual tokens/window | encoder   281.9 ms  LM prefill   187.0 ms per window | encoder share 60%
+Qwen3-VL-8B-Instruct  320x240  grid 16x20,    640 visual tokens/window | encoder    13.8 ms  LM prefill    21.9 ms per window | encoder share 39%
+Qwen3-VL-8B-Instruct  640x480  grid 30x40,   2400 visual tokens/window | encoder    40.1 ms  LM prefill    77.8 ms per window | encoder share 34%
+Qwen3-VL-8B-Instruct 1280x720  grid 44x80,   7040 visual tokens/window | encoder   136.9 ms  LM prefill   235.5 ms per window | encoder share 37%
+Qwen3-VL-8B-Instruct 1920x1080 grid 68x120,  16320 visual tokens/window | encoder   418.4 ms  LM prefill   615.7 ms per window | encoder share 40%

@@ -1,0 +1,22 @@
+
+== Qwen3-VL-2B-Instruct: 736 yes/no questions on 10 videos (52% yes)
+frames      | tokens |   acc | AUROC | acc vs recent16 [95% CI]  | AUROC vs recent16 [95% CI]
+recent16    |    593 | 0.636 | 0.723 | +0.000 [+0.000, +0.000] | +0.000 [+0.000, +0.000]
+recent64    |   2293 | 0.659 | 0.740 | +0.023 [-0.001, +0.043] | +0.018 [-0.000, +0.034]
+uniform64   |   2278 | 0.655 | 0.737 | +0.019 [-0.008, +0.046] | +0.014 [-0.003, +0.030]
+retrieve64  |   2280 | 0.652 | 0.731 | +0.016 [-0.027, +0.064] | +0.009 [-0.019, +0.032]
+long0.5     |  15153 | 0.660 | 0.754 | +0.024 [-0.013, +0.062] | +0.032 [-0.003, +0.064]
+long1       |  30282 | 0.667 | 0.755 | +0.031 [-0.011, +0.069] | +0.032 [-0.012, +0.070]
+  Order Judging(Y/N)               n=409 | acc recent16=0.53 recent64=0.55 uniform64=0.56 retrieve64=0.55 long0.5=0.56 long1=0.56
+  Whether Something Happened(Y/N)  n=327 | acc recent16=0.76 recent64=0.80 uniform64=0.77 retrieve64=0.78 long0.5=0.79 long1=0.80
+
+== Qwen3-VL-8B-Instruct: 736 yes/no questions on 10 videos (52% yes)
+frames      | tokens |   acc | AUROC | acc vs recent16 [95% CI]  | AUROC vs recent16 [95% CI]
+recent16    |    593 | 0.674 | 0.760 | +0.000 [+0.000, +0.000] | +0.000 [+0.000, +0.000]
+recent64    |   2293 | 0.685 | 0.768 | +0.011 [-0.017, +0.041] | +0.008 [-0.007, +0.023]
+uniform64   |   2278 | 0.702 | 0.786 | +0.029 [+0.005, +0.060] | +0.026 [+0.005, +0.048]
+retrieve64  |   2280 | 0.688 | 0.764 | +0.014 [-0.024, +0.040] | +0.004 [-0.034, +0.032]
+long0.5     |  15153 | 0.720 | 0.791 | +0.046 [+0.013, +0.083] | +0.031 [-0.001, +0.061]
+long1       |  30282 | 0.701 | 0.790 | +0.027 [-0.014, +0.063] | +0.030 [-0.006, +0.065]
+  Order Judging(Y/N)               n=409 | acc recent16=0.56 recent64=0.59 uniform64=0.61 retrieve64=0.61 long0.5=0.62 long1=0.61
+  Whether Something Happened(Y/N)  n=327 | acc recent16=0.81 recent64=0.81 uniform64=0.82 retrieve64=0.79 long0.5=0.84 long1=0.82

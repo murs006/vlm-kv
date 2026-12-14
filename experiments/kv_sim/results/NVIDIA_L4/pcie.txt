@@ -1,0 +1,5 @@
+KV per token 112 KB; block (16 tokens, one layer) 64 KB
+one 2 GB copy  H2D   12.4 GB/s
+one 2 GB copy  D2H   13.2 GB/s
+64 KB blocks one by one H2D    4.4 GB/s (15.0 us/block)
+contiguous copy + scatter on GPU H2D   11.1 GB/s

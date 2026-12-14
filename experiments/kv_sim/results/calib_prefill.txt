@@ -1,0 +1,5 @@
+L tokens | fresh prefill ms/request | append 136 tokens to cached L, ms/request | cache hit share
+   738 n=512 |   4.198 |   1.311 | 0.84
+  1400 n=414 |   8.030 |   1.460 | 0.91
+  2800 n=216 |  16.817 |   3.225 | 0.95
+  5600 n=110 |  36.578 |   5.766 | 0.98

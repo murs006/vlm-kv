@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen3-VL-2B-Instruct", "ptype": "detailed", "window_s": 32, "variant": "fps2", "gpu": "NVIDIA_L4", "tag": "c3_0.9", "N": 25, "n_req": 100, "late_frac": 0.17, "errors": 0, "e2e_p50": 20.730168104171753, "e2e_p95": 39.69171118736267, "e2e_p99": 44.80989122390747, "prompt_tok": 2868, "out_tok": 343, "wall_s": 140.87303280830383}

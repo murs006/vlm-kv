@@ -1,0 +1,12 @@
+ms per decode step (median over traced steps); GPU NVIDIA_H200, roofline at 4.80 TB/s
+model            B      L mix  client   wall  idle      qkv   o_proj   mlp_up mlp_down  lm_head attentio kv_write elementw sampling    other attn x  lin x kern/st
+Qwen3-VL-2B      1   1024   n    2.11    nan   nan      nan      nan      nan      nan      nan      nan      nan      nan      nan      nan    nan    nan     nan
+Qwen3-VL-2B      1  16384   n    2.56    nan   nan      nan      nan      nan      nan      nan      nan      nan      nan      nan      nan    nan    nan     nan
+Qwen3-VL-2B     16   1024   n    2.66    nan   nan      nan      nan      nan      nan      nan      nan      nan      nan      nan      nan    nan    nan     nan
+Qwen3-VL-2B     16  16384   n    9.18    nan   nan      nan      nan      nan      nan      nan      nan      nan      nan      nan      nan    nan    nan     nan
+Qwen3-VL-2B     64   1024   n    4.35    nan   nan      nan      nan      nan      nan      nan      nan      nan      nan      nan      nan    nan    nan     nan
+Qwen3-VL-8B      1   1024   n    5.28    nan   nan      nan      nan      nan      nan      nan      nan      nan      nan      nan      nan    nan    nan     nan
+Qwen3-VL-8B      1  16384   n    5.86    nan   nan      nan      nan      nan      nan      nan      nan      nan      nan      nan      nan    nan    nan     nan
+Qwen3-VL-8B     16   1024   n    5.95    nan   nan      nan      nan      nan      nan      nan      nan      nan      nan      nan      nan    nan    nan     nan
+Qwen3-VL-8B     16  16384   n   14.19    nan   nan      nan      nan      nan      nan      nan      nan      nan      nan      nan      nan    nan    nan     nan
+Qwen3-VL-8B     64   1024   n    8.10    nan   nan      nan      nan      nan      nan      nan      nan      nan      nan      nan      nan    nan    nan     nan

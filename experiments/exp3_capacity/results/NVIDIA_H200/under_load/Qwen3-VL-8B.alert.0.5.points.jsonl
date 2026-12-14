@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen3-VL-8B-Instruct", "ptype": "alert", "window_s": 8, "variant": "fps2", "gpu": "NVIDIA_H200", "tag": "c3_0.5", "N": 148, "n_req": 888, "late_frac": 0.18018018018018017, "errors": 0, "e2e_p50": 0.270338773727417, "e2e_p95": 17.510615587234497, "e2e_p99": 18.95192313194275, "prompt_tok": 738, "out_tok": 13, "wall_s": 59.59627652168274}

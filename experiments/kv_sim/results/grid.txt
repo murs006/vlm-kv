@@ -1,0 +1,27 @@
+Cameras per H200 (2B, alerts, 2 fps). keep = share of tokens kept in KV. GPU-only unless '+CPU'. No encoder-output cache (a miss re-encodes the window, as in stock vLLM).
+
+== a query every 8 s; columns W = 8 s, 16 s, 32 s, 64 s
+recompute every window                           |   913 |   470 |   234 |   114
+recompute, encoder outputs cached                |   913 |   620 |   372 |   196
+keep KV, LRU (stock vLLM)                        |   913 (100% hit, 0% load) |   726 (77% hit, 0% load) |   351 (53% hit, 0% load) |   161 (40% hit, 0% load)
+keep KV, LRU + CPU memory (LMCache-like)         |   913 (100% hit, 0% load) |   895 (0% hit, 100% load) |   860 (0% hit, 100% load) |   576 (0% hit, 94% load)
+keep KV, oracle evict                            |   913 (100% hit, 0% load) |   813 (89% hit, 0% load) |   491 (72% hit, 0% load) |   249 (64% hit, 0% load)
+keep KV, oracle evict + CPU memory + prefetch    |   913 (100% hit, 0% load) |   895 (82% hit, 18% load) |   860 (42% hit, 58% load) |   585 (28% hit, 66% load)
+keep KV, LRU, FP8 KV                             |   913 (100% hit, 0% load) |   895 (100% hit, 0% load) |   726 (100% hit, 0% load) |   348 (100% hit, 0% load)
+keep KV, LRU, FP8 KV + keep 50% of tokens        |  1182 (100% hit, 0% load) |  1171 (100% hit, 0% load) |  1159 (100% hit, 0% load) |   726 (100% hit, 0% load)
+keep KV, oracle + CPU, FP8 + 50%                 |  1182 (100% hit, 0% load) |  1171 (100% hit, 0% load) |  1159 (100% hit, 0% load) |  1125 (66% hit, 34% load)
+compute bound (unlimited KV memory)              |   913 (100% hit, 0% load) |   895 (100% hit, 0% load) |   860 (100% hit, 0% load) |   801 (100% hit, 0% load)
+compute bound, keep 50% of tokens                |  1182 (100% hit, 0% load) |  1171 (100% hit, 0% load) |  1159 (100% hit, 0% load) |  1125 (100% hit, 0% load)
+
+== a query every 2 s; columns W = 8 s, 16 s, 32 s, 64 s
+recompute every window                           |   229 |   117 |    58 |    27
+recompute, encoder outputs cached                |   357 |   206 |   109 |    53
+keep KV, LRU (stock vLLM)                        |   750 (100% hit, 0% load) |   732 (100% hit, 0% load) |   351 (95% hit, 0% load) |   161 (87% hit, 0% load)
+keep KV, LRU + CPU memory (LMCache-like)         |   750 (100% hit, 0% load) |   732 (100% hit, 0% load) |   444 (19% hit, 81% load) |   213 (14% hit, 86% load)
+keep KV, oracle evict                            |   750 (100% hit, 0% load) |   732 (100% hit, 0% load) |   386 (93% hit, 0% load) |   185 (89% hit, 0% load)
+keep KV, oracle evict + CPU memory + prefetch    |   750 (100% hit, 0% load) |   732 (100% hit, 0% load) |   703 (57% hit, 43% load) |   357 (51% hit, 49% load)
+keep KV, LRU, FP8 KV                             |   750 (100% hit, 0% load) |   732 (100% hit, 0% load) |   703 (100% hit, 0% load) |   351 (100% hit, 0% load)
+keep KV, LRU, FP8 KV + keep 50% of tokens        |   925 (100% hit, 0% load) |   919 (100% hit, 0% load) |   907 (100% hit, 0% load) |   732 (100% hit, 0% load)
+keep KV, oracle + CPU, FP8 + 50%                 |   925 (100% hit, 0% load) |   919 (100% hit, 0% load) |   907 (100% hit, 0% load) |   878 (87% hit, 13% load)
+compute bound (unlimited KV memory)              |   750 (100% hit, 0% load) |   732 (100% hit, 0% load) |   703 (100% hit, 0% load) |   656 (100% hit, 0% load)
+compute bound, keep 50% of tokens                |   925 (100% hit, 0% load) |   919 (100% hit, 0% load) |   907 (100% hit, 0% load) |   878 (100% hit, 0% load)
